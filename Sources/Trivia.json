@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "SPACE-0000001",
+    "genre": "宇宙",
+    "title": "太陽は太陽系の質量の約99.85%を占める",
+    "teaser": "太陽系の質量のほとんどは・・・",
+    "detail": "惑星や小惑星をすべて合わせても太陽の質量には遠く及ばない。太陽の重力が太陽系の天体の運動を支配している。",
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter1-1/",
+        "verification": "照合済み"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000002",
+    "genre": "宇宙",
+    "title": "太陽のエネルギー源は核融合である",
+    "teaser": "太陽が輝く仕組みは・・・",
+    "detail": "中心部で水素の原子核が融合してヘリウムになる過程でエネルギーが放出される。",
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/sun/facts/",
+        "verification": "照合済み"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000003",
+    "genre": "宇宙",
+    "title": "太陽の表面温度は約5500℃である",
+    "teaser": "太陽の表面温度は・・・",
+    "detail": "普段見えている光球の有効温度は約5770ケルビンで、摂氏では約5500度になる。",
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/sun/facts/",
+        "verification": "照合済み"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000004",
+    "genre": "宇宙",
+    "title": "太陽のコロナは光球より高温である",
+    "teaser": "太陽の外側の大気は・・・",
+    "detail": "コロナは百万度級に達することがあり、光球よりはるかに高温である。加熱の仕組みは研究が続いている。",
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/sun/facts/",
+        "verification": "照合済み"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000005",
+    "genre": "宇宙",
+    "title": "太陽黒点は周囲より低温である",
+    "teaser": "太陽の黒い点の正体は・・・",
+    "detail": "強い磁場が熱の輸送を妨げるため、周囲の光球より温度が低く暗く見える。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E9%99%BD%E9%BB%92%E7%82%B9",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000006",
+    "genre": "宇宙",
+    "title": "太陽活動には約11年の周期がある",
+    "teaser": "太陽活動の周期は・・・",
+    "detail": "黒点数などの活動指標はおおむね11年周期で増減するが、周期の長さは一定ではない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E9%99%BD%E6%B4%BB%E5%8B%95%E5%91%A8%E6%9C%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000007",
+    "genre": "宇宙",
+    "title": "太陽風は荷電粒子の流れである",
+    "teaser": "太陽から吹く風の正体は・・・",
+    "detail": "太陽の外層から電子や陽子などが宇宙空間へ流れ出す。地球の磁気圏にも影響を与える。",
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/sun/facts/",
+        "verification": "照合済み"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000008",
+    "genre": "宇宙",
+    "title": "太陽光が地球に届くまで約8分20秒かかる",
+    "teaser": "太陽の光が地球に届く時間は・・・",
+    "detail": "平均距離約1天文単位を光速で進む時間であり、地球の公転位置によって少し変化する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%96%87%E5%8D%98%E4%BD%8D",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000009",
+    "genre": "宇宙",
+    "title": "水星の公転周期は約88日である",
+    "teaser": "水星の一年は・・・",
+    "detail": "太陽に最も近い惑星であり、地球より短い時間で太陽を一周する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000010",
+    "genre": "宇宙",
+    "title": "水星の太陽日は約176地球日である",
+    "teaser": "水星で日の出から次の日の出までは・・・",
+    "detail": "自転と公転の組み合わせにより、太陽日は水星の公転周期の約2倍になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000011",
+    "genre": "宇宙",
+    "title": "水星の極には水の氷が存在する",
+    "teaser": "太陽に最も近い惑星の氷は・・・",
+    "detail": "極付近の永久影にあるクレーターでは日光が届かず、水の氷が残ることが観測されている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000012",
+    "genre": "宇宙",
+    "title": "金星は水星より表面温度が高い",
+    "teaser": "太陽系で最も表面が高温の惑星は・・・",
+    "detail": "二酸化炭素を主成分とする厚い大気の温室効果により、平均表面温度は約460℃に達する。",
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/venus/venus-facts/",
+        "verification": "照合済み"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000013",
+    "genre": "宇宙",
+    "title": "金星の自転周期は公転周期より長い",
+    "teaser": "金星の自転と公転を比べると・・・",
+    "detail": "恒星に対する自転は約243地球日、公転は約225地球日である。太陽日とは区別が必要である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000014",
+    "genre": "宇宙",
+    "title": "金星は地球と逆向きに自転する",
+    "teaser": "金星の自転方向は・・・",
+    "detail": "多くの惑星とは逆の向きに自転するため、地表から見れば太陽は西から昇る。",
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/venus/venus-facts/",
+        "verification": "照合済み"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000015",
+    "genre": "宇宙",
+    "title": "金星の雲には硫酸の液滴がある",
+    "teaser": "金星の雲の成分は・・・",
+    "detail": "厚い雲には硫酸の液滴が含まれる。地球の水滴主体の雲とは性質が異なる。",
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/venus/venus-facts/",
+        "verification": "照合済み"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000016",
+    "genre": "宇宙",
+    "title": "地球の季節は主に地軸の傾きで生じる",
+    "teaser": "四季が生まれる主な理由は・・・",
+    "detail": "地軸が公転面に対して傾いているため、季節によって日照時間と太陽高度が変わる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AD%A3%E7%AF%80",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000017",
+    "genre": "宇宙",
+    "title": "地球の赤道半径は極半径より大きい",
+    "teaser": "地球は完全な球ではなく・・・",
+    "detail": "自転の影響で赤道付近が膨らみ、極方向にややつぶれた形をしている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000018",
+    "genre": "宇宙",
+    "title": "地球の磁場は主に外核の運動で生じる",
+    "teaser": "地球の磁場を作る場所は・・・",
+    "detail": "電気伝導性を持つ液体金属の運動が磁場を維持する地球ダイナモの仕組みで説明される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%A3%81%E6%B0%97",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000019",
+    "genre": "宇宙",
+    "title": "オーロラは大気中の原子などが発光する現象である",
+    "teaser": "オーロラが光る理由は・・・",
+    "detail": "磁気圏から降り込む荷電粒子が酸素や窒素などを励起し、光を放出させる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000020",
+    "genre": "宇宙",
+    "title": "月は地球にほぼ同じ面を向け続ける",
+    "teaser": "月の同じ面が見える理由は・・・",
+    "detail": "月の自転周期と地球の周りの公転周期がほぼ一致する同期自転のためである。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%88",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000021",
+    "genre": "宇宙",
+    "title": "月は年間約3.8cm地球から遠ざかる",
+    "teaser": "月と地球の距離の変化は・・・",
+    "detail": "潮汐相互作用によって月の軌道が変化する。月面反射鏡を使ったレーザー測距で測定されている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E6%B8%AC%E8%B7%9D%E5%AE%9F%E9%A8%93",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000022",
+    "genre": "宇宙",
+    "title": "月の裏側にも昼と夜がある",
+    "teaser": "月の裏側はいつも暗いのか・・・",
+    "detail": "月の裏側は地球から見えにくい面を指し、太陽光が当たらない面という意味ではない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E3%81%AE%E8%A3%8F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000023",
+    "genre": "宇宙",
+    "title": "月の重力は地球の約6分の1である",
+    "teaser": "月面での重力は・・・",
+    "detail": "月面の重力加速度は約1.62メートル毎秒毎秒で、地球表面より小さい。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%88",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000024",
+    "genre": "宇宙",
+    "title": "月の海は液体の海ではない",
+    "teaser": "月面の海の正体は・・・",
+    "detail": "月の海と呼ばれる暗い平原の多くは、過去の火山活動で広がった玄武岩質の地形である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E3%81%AE%E6%B5%B7",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000025",
+    "genre": "宇宙",
+    "title": "月の極付近には水の氷がある",
+    "teaser": "月に存在する氷は・・・",
+    "detail": "日光がほとんど届かない極付近の永久影などで水の氷が確認されている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E3%81%AE%E6%B0%B4",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000026",
+    "genre": "宇宙",
+    "title": "日食は月が太陽を隠す現象である",
+    "teaser": "日食が起きる配置は・・・",
+    "detail": "新月付近で月が太陽と地球の間に入り、月の影が地球に落ちると日食が起きる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%A3%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000027",
+    "genre": "宇宙",
+    "title": "月食は地球の影に月が入る現象である",
+    "teaser": "月食が起きる配置は・・・",
+    "detail": "満月付近で太陽と地球と月が並び、月が地球の影を通過すると月食になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E9%A3%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000028",
+    "genre": "宇宙",
+    "title": "火星の一日は地球より約40分長い",
+    "teaser": "火星の一日の長さは・・・",
+    "detail": "火星の平均太陽日は約24時間39分で、探査機の運用ではソルと呼ばれる単位が使われる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000029",
+    "genre": "宇宙",
+    "title": "火星が赤く見えるのは酸化鉄のためである",
+    "teaser": "火星が赤い理由は・・・",
+    "detail": "表面の土壌やちりに含まれる酸化鉄が赤みを与えている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000030",
+    "genre": "宇宙",
+    "title": "火星のオリンポス山は巨大な盾状火山である",
+    "teaser": "火星にある巨大な山は・・・",
+    "detail": "オリンポス山は周辺地形から20km以上の高さに達する巨大火山である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%AA%E3%83%B3%E3%83%9D%E3%82%B9%E5%B1%B1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000031",
+    "genre": "宇宙",
+    "title": "火星のマリネリス峡谷は約4000kmに及ぶ",
+    "teaser": "火星の巨大峡谷の長さは・・・",
+    "detail": "マリネリス峡谷は火星の赤道付近に広がる大規模な峡谷系である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AA%E3%83%8D%E3%83%AA%E3%82%B9%E5%B3%A1%E8%B0%B7",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000032",
+    "genre": "宇宙",
+    "title": "火星にはフォボスとダイモスという衛星がある",
+    "teaser": "火星の二つの月は・・・",
+    "detail": "どちらも地球の月より小さく、不規則な形をしている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E3%81%AE%E8%A1%9B%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000033",
+    "genre": "宇宙",
+    "title": "火星では青みがかった夕焼けが見られる",
+    "teaser": "火星の夕焼けの色は・・・",
+    "detail": "大気中の細かなちりによる光の散乱のため、太陽付近が青っぽく見えることがある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000034",
+    "genre": "宇宙",
+    "title": "木星は太陽系最大の惑星である",
+    "teaser": "太陽系で最大の惑星は・・・",
+    "detail": "木星の質量は地球の約318倍で、水素とヘリウムを主成分とする巨大惑星である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000035",
+    "genre": "宇宙",
+    "title": "木星の自転周期は約10時間である",
+    "teaser": "木星の一日の長さは・・・",
+    "detail": "巨大な惑星だが高速で自転しており、緯度や測定方法によって周期は異なる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000036",
+    "genre": "宇宙",
+    "title": "木星の大赤斑は巨大な嵐である",
+    "teaser": "木星の赤い模様の正体は・・・",
+    "detail": "大赤斑は長期間観測されている高気圧性の渦であり、その大きさは時間とともに変化している。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B5%A4%E6%96%91",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000037",
+    "genre": "宇宙",
+    "title": "木星にも環がある",
+    "teaser": "土星以外の惑星の環は・・・",
+    "detail": "木星には主に微細なちりでできた淡い環があり、土星の環ほど目立たない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%98%9F%E3%81%AE%E7%92%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000038",
+    "genre": "宇宙",
+    "title": "イオでは活発な火山活動が起きている",
+    "teaser": "木星の衛星イオの特徴は・・・",
+    "detail": "木星などから受ける潮汐力によって内部が加熱され、多数の火山が活動している。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%AA_(%E8%A1%9B%E6%98%9F)",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000039",
+    "genre": "宇宙",
+    "title": "エウロパには地下海があると考えられている",
+    "teaser": "氷に覆われたエウロパの内部は・・・",
+    "detail": "磁場観測などから氷殻の下に塩水の海が存在する可能性が強く示されている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%82%A6%E3%83%AD%E3%83%91_(%E8%A1%9B%E6%98%9F)",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000040",
+    "genre": "宇宙",
+    "title": "ガニメデは水星より直径が大きい",
+    "teaser": "太陽系最大の衛星の大きさは・・・",
+    "detail": "木星の衛星ガニメデは水星より直径が大きいが、質量は水星より小さい。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%8B%E3%83%A1%E3%83%87_(%E8%A1%9B%E6%98%9F)",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000041",
+    "genre": "宇宙",
+    "title": "ガニメデは固有の磁場を持つ",
+    "teaser": "ガニメデが持つ珍しい性質は・・・",
+    "detail": "ガニメデには内部に由来する固有の磁場があり、衛星として珍しい特徴である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%8B%E3%83%A1%E3%83%87_(%E8%A1%9B%E6%98%9F)",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000042",
+    "genre": "宇宙",
+    "title": "土星の平均密度は水より小さい",
+    "teaser": "土星の平均密度は・・・",
+    "detail": "土星は水素やヘリウムを主成分とし、平均密度は約0.69グラム毎立方センチメートルである。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000043",
+    "genre": "宇宙",
+    "title": "土星の環は主に氷の粒子でできている",
+    "teaser": "土星の環の材料は・・・",
+    "detail": "環は一枚の固体ではなく、さまざまな大きさの氷主体の粒子が土星を周回している。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E6%98%9F%E3%81%AE%E7%92%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000044",
+    "genre": "宇宙",
+    "title": "土星の北極には六角形の雲模様がある",
+    "teaser": "土星の北極の不思議な形は・・・",
+    "detail": "北極付近のジェット気流に関連した六角形の模様が長期間観測されている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E6%98%9F%E3%81%AE%E5%85%AD%E8%A7%92%E5%BD%A2",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000045",
+    "genre": "宇宙",
+    "title": "タイタンにはメタンなどの湖がある",
+    "teaser": "タイタンの湖を満たす液体は・・・",
+    "detail": "低温の地表には液体メタンやエタンを含む湖や海が存在する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%82%BF%E3%83%B3_(%E8%A1%9B%E6%98%9F)",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000046",
+    "genre": "宇宙",
+    "title": "タイタンは窒素主体の厚い大気を持つ",
+    "teaser": "タイタンの大気の主成分は・・・",
+    "detail": "土星の衛星タイタンは窒素を主成分とする濃い大気を持ち、表面気圧は地球より高い。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%82%BF%E3%83%B3_(%E8%A1%9B%E6%98%9F)",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000047",
+    "genre": "宇宙",
+    "title": "エンケラドゥスは水蒸気や氷を噴出する",
+    "teaser": "エンケラドゥスの南極から出るものは・・・",
+    "detail": "南極付近の割れ目から水蒸気や氷粒子が噴出し、地下の海と関係すると考えられている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%B3%E3%82%B1%E3%83%A9%E3%83%89%E3%82%A5%E3%82%B9_(%E8%A1%9B%E6%98%9F)",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000048",
+    "genre": "宇宙",
+    "title": "天王星の自転軸は大きく傾いている",
+    "teaser": "天王星の自転の特徴は・・・",
+    "detail": "自転軸の傾きは約98度で、横倒しに近い姿勢で太陽の周りを公転する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000049",
+    "genre": "宇宙",
+    "title": "天王星の青緑色にはメタンが関係する",
+    "teaser": "天王星の色の理由は・・・",
+    "detail": "大気中のメタンが赤い光を吸収することが青緑色の見え方に関係している。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000050",
+    "genre": "宇宙",
+    "title": "海王星の公転周期は約165年である",
+    "teaser": "海王星の一年は・・・",
+    "detail": "太陽から遠い軌道を回るため、一周するのに地球の約165年を要する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E7%8E%8B%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000051",
+    "genre": "宇宙",
+    "title": "海王星には非常に高速な風が吹く",
+    "teaser": "海王星の風の速さは・・・",
+    "detail": "大気中では秒速数百メートルに達する風が観測されている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E7%8E%8B%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000052",
+    "genre": "宇宙",
+    "title": "トリトンは海王星の自転と逆向きに公転する",
+    "teaser": "トリトンの公転方向は・・・",
+    "detail": "大型衛星として珍しい逆行軌道を持ち、捕獲された天体である可能性が考えられている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AA%E3%83%88%E3%83%B3_(%E8%A1%9B%E6%98%9F)",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000053",
+    "genre": "宇宙",
+    "title": "冥王星は準惑星に分類される",
+    "teaser": "冥王星の現在の分類は・・・",
+    "detail": "国際天文学連合の2006年の定義により、冥王星は惑星ではなく準惑星に分類される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%86%A5%E7%8E%8B%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000054",
+    "genre": "宇宙",
+    "title": "冥王星にはハート形に見える領域がある",
+    "teaser": "冥王星の特徴的な模様は・・・",
+    "detail": "トンボー地域と呼ばれる明るい領域が探査機ニューホライズンズの画像で知られるようになった。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%B3%E3%83%9C%E3%83%BC%E5%9C%B0%E5%9F%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000055",
+    "genre": "宇宙",
+    "title": "ケレスは小惑星帯にある準惑星である",
+    "teaser": "火星と木星の間にある準惑星は・・・",
+    "detail": "ケレスは主小惑星帯最大の天体で、球形に近い形を持つ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%83%AC%E3%82%B9_(%E6%BA%96%E6%83%91%E6%98%9F)",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000056",
+    "genre": "宇宙",
+    "title": "彗星の尾は概ね太陽と反対側に伸びる",
+    "teaser": "彗星の尾が伸びる方向は・・・",
+    "detail": "イオンの尾は太陽風の影響を受け、ちりの尾は太陽光の圧力などで曲がることがある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BD%97%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000057",
+    "genre": "宇宙",
+    "title": "流星は大気中で生じる発光現象である",
+    "teaser": "流れ星の正体は・・・",
+    "detail": "宇宙の小さな物体が大気に高速で突入すると、加熱や電離に伴って光が生じる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%81%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000058",
+    "genre": "宇宙",
+    "title": "ペルセウス座流星群の母天体はスイフト・タットル彗星である",
+    "teaser": "夏の流星群を生む彗星は・・・",
+    "detail": "地球が彗星の残したちりの流れを横切ると、多数の流星が見られる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%AB%E3%82%BB%E3%82%A6%E3%82%B9%E5%BA%A7%E6%B5%81%E6%98%9F%E7%BE%A4",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000059",
+    "genre": "宇宙",
+    "title": "小惑星リュウグウの試料は地球に持ち帰られた",
+    "teaser": "はやぶさ2が持ち帰ったものは・・・",
+    "detail": "日本の探査機はリュウグウの試料を採取し、2020年に帰還カプセルで地球へ届けた。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%81%AF%E3%82%84%E3%81%B6%E3%81%952",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000060",
+    "genre": "宇宙",
+    "title": "光年は時間ではなく距離の単位である",
+    "teaser": "光年が表す量は・・・",
+    "detail": "光が真空中を一年間に進む距離で、約9.46兆キロメートルに相当する。",
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/sun/facts/",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000061",
+    "genre": "宇宙",
+    "title": "1パーセクは約3.26光年である",
+    "teaser": "天文学のパーセクとは・・・",
+    "detail": "年周視差が1秒角となる距離を基に定義される天文学の距離単位である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%BC%E3%82%BB%E3%82%AF",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000062",
+    "genre": "宇宙",
+    "title": "太陽に最も近い恒星はプロキシマ・ケンタウリである",
+    "teaser": "太陽の次に近い恒星は・・・",
+    "detail": "ケンタウルス座の方向にあり、太陽から約4.24光年離れている。",
+    "sources": [
+      {
+        "name": "NASA Science",
+        "url": "https://science.nasa.gov/sun/facts/",
+        "verification": "照合済み"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000063",
+    "genre": "宇宙",
+    "title": "恒星の色は表面温度と関係する",
+    "teaser": "青い星と赤い星の温度差は・・・",
+    "detail": "一般に青い恒星は赤い恒星より表面温度が高い。色は温度を推定する手掛かりになる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%81%92%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000064",
+    "genre": "宇宙",
+    "title": "赤色矮星は長寿命の恒星である",
+    "teaser": "小さな恒星の寿命は・・・",
+    "detail": "低質量の赤色矮星は燃料の消費が遅く、理論上は宇宙の現在の年齢を大きく超える寿命を持つ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E8%89%B2%E7%9F%AE%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000065",
+    "genre": "宇宙",
+    "title": "白色矮星は恒星進化の残骸である",
+    "teaser": "白色矮星の正体は・・・",
+    "detail": "太陽程度の質量の恒星が外層を失った後に残る高密度の天体で、通常の核融合はほぼ停止している。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E8%89%B2%E7%9F%AE%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000066",
+    "genre": "宇宙",
+    "title": "中性子星は都市ほどの大きさに恒星級の質量を持つ",
+    "teaser": "中性子星の密度は・・・",
+    "detail": "典型的な中性子星は直径数十キロメートル程度に太陽に匹敵する質量が集中している。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%80%A7%E5%AD%90%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000067",
+    "genre": "宇宙",
+    "title": "パルサーは周期的な電磁波を観測できる天体である",
+    "teaser": "宇宙の規則的な点滅の正体は・・・",
+    "detail": "回転する中性子星の放射ビームが地球の方向を通過するたびにパルスが観測される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%AB%E3%82%B5%E3%83%BC",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000068",
+    "genre": "宇宙",
+    "title": "超新星爆発には複数の仕組みがある",
+    "teaser": "恒星の大爆発が起こる理由は・・・",
+    "detail": "大質量星の中心核崩壊や白色矮星の熱核爆発など、異なる過程で超新星が生じる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E8%B6%85%E6%96%B0%E6%98%9F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000069",
+    "genre": "宇宙",
+    "title": "惑星状星雲は惑星そのものではない",
+    "teaser": "惑星状星雲の正体は・・・",
+    "detail": "進化した恒星が放出したガスが中心星の放射で電離して輝く天体である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%83%91%E6%98%9F%E7%8A%B6%E6%98%9F%E9%9B%B2",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000070",
+    "genre": "宇宙",
+    "title": "ブラックホールの事象の地平面からは光も脱出できない",
+    "teaser": "ブラックホールの境界とは・・・",
+    "detail": "事象の地平面の内側からは、外部の遠方へ信号を送ることができない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BA%8B%E8%B1%A1%E3%81%AE%E5%9C%B0%E5%B9%B3%E9%9D%A2",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000071",
+    "genre": "宇宙",
+    "title": "ブラックホールの周囲には明るい降着円盤ができることがある",
+    "teaser": "黒い天体の周囲が輝く理由は・・・",
+    "detail": "落下する物質が円盤を形成して加熱され、強い電磁波を放射する場合がある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%99%8D%E7%9D%80%E5%86%86%E7%9B%A4",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000072",
+    "genre": "宇宙",
+    "title": "天の川銀河の中心には巨大ブラックホールがある",
+    "teaser": "私たちの銀河の中心には・・・",
+    "detail": "いて座Aスターに対応する天体の質量は、恒星の軌道観測などから太陽の約400万倍と推定されている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%81%84%E3%81%A6%E5%BA%A7A%2A",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000073",
+    "genre": "宇宙",
+    "title": "最初に公開されたブラックホール画像はM87銀河の中心である",
+    "teaser": "初めて撮影されたブラックホールは・・・",
+    "detail": "2019年にイベントホライズンテレスコープがM87中心のブラックホール周辺のリング状画像を公開した。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%83%9B%E3%83%A9%E3%82%A4%E3%82%BA%E3%83%B3%E3%83%86%E3%83%AC%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%97",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000074",
+    "genre": "宇宙",
+    "title": "重力波は時空のゆがみが伝わる波である",
+    "teaser": "重力波の正体は・・・",
+    "detail": "加速運動する質量の分布変化などによって生じ、真空中を光速で伝わる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%87%8D%E5%8A%9B%E6%B3%A2",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000075",
+    "genre": "宇宙",
+    "title": "重力波の初直接検出は2015年である",
+    "teaser": "初めて重力波を直接検出した年は・・・",
+    "detail": "LIGOは2015年に連星ブラックホールの合体に由来する信号を観測し、翌年に発表した。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/GW150914",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000076",
+    "genre": "宇宙",
+    "title": "天の川銀河は棒渦巻銀河である",
+    "teaser": "私たちの銀河の形は・・・",
+    "detail": "中心付近に棒状の構造を持ち、その周囲に渦巻腕が広がる銀河と考えられている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%8A%80%E6%B2%B3%E7%B3%BB",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000077",
+    "genre": "宇宙",
+    "title": "アンドロメダ銀河は約250万光年離れている",
+    "teaser": "近隣の大型銀河までの距離は・・・",
+    "detail": "アンドロメダ銀河は局部銀河群に属する大型の渦巻銀河である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AD%E3%83%A1%E3%83%80%E9%8A%80%E6%B2%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000078",
+    "genre": "宇宙",
+    "title": "宇宙マイクロ波背景放射の温度は約2.7Kである",
+    "teaser": "宇宙に広がる背景放射の温度は・・・",
+    "detail": "初期宇宙の高温状態の名残である放射が、宇宙膨張によって冷えたものと解釈されている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E6%B3%A2%E8%83%8C%E6%99%AF%E6%94%BE%E5%B0%84",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000079",
+    "genre": "宇宙",
+    "title": "宇宙の年齢は標準宇宙論で約138億年である",
+    "teaser": "宇宙が誕生してからの時間は・・・",
+    "detail": "宇宙背景放射などの観測を標準的な宇宙論モデルに当てはめて推定した値である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E3%81%AE%E5%B9%B4%E9%BD%A2",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000080",
+    "genre": "宇宙",
+    "title": "遠方の銀河ほど概して大きな赤方偏移を示す",
+    "teaser": "銀河の距離と光の変化の関係は・・・",
+    "detail": "宇宙膨張に伴って光の波長が伸びる。近傍では固有運動の影響も無視できない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%83%96%E3%83%AB%E2%80%93%E3%83%AB%E3%83%A1%E3%83%BC%E3%83%88%E3%83%AB%E3%81%AE%E6%B3%95%E5%89%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000081",
+    "genre": "宇宙",
+    "title": "宇宙膨張は加速していると考えられている",
+    "teaser": "宇宙の膨張速度の変化は・・・",
+    "detail": "遠方の超新星などの観測は、近年の宇宙膨張が加速しているという解釈を支持する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%AE%99%E3%81%AE%E5%8A%A0%E9%80%9F%E8%86%A8%E5%BC%B5",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000082",
+    "genre": "宇宙",
+    "title": "暗黒物質は主に重力の影響から推定される",
+    "teaser": "目に見えない物質を調べる方法は・・・",
+    "detail": "銀河の運動や重力レンズなどの観測から存在が推定されるが、正体は未解明である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9A%97%E9%BB%92%E7%89%A9%E8%B3%AA",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000083",
+    "genre": "宇宙",
+    "title": "重力レンズは重力によって光の経路が曲がる現象である",
+    "teaser": "宇宙の天然レンズの仕組みは・・・",
+    "detail": "大質量天体の重力によって背景天体の像がゆがんだり、複数に見えたりする。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%87%8D%E5%8A%9B%E3%83%AC%E3%83%B3%E3%82%BA",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000084",
+    "genre": "宇宙",
+    "title": "太陽系外惑星は恒星の減光から発見できる",
+    "teaser": "惑星を直接見ずに発見する方法は・・・",
+    "detail": "惑星が恒星の手前を通過すると明るさがわずかに減る。これを繰り返し観測するのがトランジット法である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B8%E3%83%83%E3%83%88%E6%B3%95",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000085",
+    "genre": "宇宙",
+    "title": "恒星の視線速度の変化から惑星を発見できる",
+    "teaser": "恒星の揺れから惑星を探す方法は・・・",
+    "detail": "惑星の重力で恒星も共通重心を回るため、スペクトルのドップラー変化から惑星を推定できる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%83%E3%83%97%E3%83%A9%E3%83%BC%E5%88%86%E5%85%89%E6%B3%95",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000086",
+    "genre": "宇宙",
+    "title": "ハビタブルゾーンは生命の存在を保証しない",
+    "teaser": "生命居住可能領域の意味は・・・",
+    "detail": "適切な大気などの条件下で地表に液体の水が存在し得る距離範囲を指し、生命の発見とは異なる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%93%E3%82%BF%E3%83%96%E3%83%AB%E3%82%BE%E3%83%BC%E3%83%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000087",
+    "genre": "宇宙",
+    "title": "宇宙空間では通常の音は伝わらない",
+    "teaser": "真空中で音が聞こえない理由は・・・",
+    "detail": "音波は物質の振動を伝える波なので、理想的な真空では伝播する媒質がない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%9F%B3%E6%B3%A2",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000088",
+    "genre": "宇宙",
+    "title": "宇宙飛行士の無重力感は自由落下による",
+    "teaser": "宇宙ステーションで浮く理由は・・・",
+    "detail": "軌道上にも地球の重力は働くが、宇宙船と乗員が一緒に自由落下するため見かけの重さが小さくなる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BE%AE%E5%B0%8F%E9%87%8D%E5%8A%9B",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000089",
+    "genre": "宇宙",
+    "title": "国際宇宙ステーションは約90分で地球を一周する",
+    "teaser": "ISSが地球を一周する時間は・・・",
+    "detail": "低地球軌道を高速で移動しており、軌道高度によって周期は多少変化する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%9A%9B%E5%AE%87%E5%AE%99%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000090",
+    "genre": "宇宙",
+    "title": "世界初の人工衛星はスプートニク1号である",
+    "teaser": "最初の人工衛星の名前は・・・",
+    "detail": "1957年にソ連が打ち上げた人工衛星で、地球周回軌道に投入された。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%97%E3%83%BC%E3%83%88%E3%83%8B%E3%82%AF1%E5%8F%B7",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000091",
+    "genre": "宇宙",
+    "title": "初めて宇宙飛行した人間はガガーリンである",
+    "teaser": "人類初の宇宙飛行士は・・・",
+    "detail": "ユーリイ・ガガーリンは1961年にボストーク1号で地球を周回した。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%BC%E3%83%AA%E3%82%A4%E3%83%BB%E3%82%AC%E3%82%AC%E3%83%BC%E3%83%AA%E3%83%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000092",
+    "genre": "宇宙",
+    "title": "人類初の月面着陸はアポロ11号である",
+    "teaser": "初めて人類が月面に降り立った計画は・・・",
+    "detail": "1969年にアポロ11号の乗員が月面に着陸し、船外活動を行った。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%9D%E3%83%AD11%E5%8F%B7",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000093",
+    "genre": "宇宙",
+    "title": "ボイジャー1号は太陽圏界面を越えた",
+    "teaser": "ボイジャー1号が越えた境界は・・・",
+    "detail": "2012年に太陽風が支配的な領域の外側に達したと判断された。太陽系の重力圏を完全に脱出した意味ではない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%82%A4%E3%82%B8%E3%83%A3%E3%83%BC1%E5%8F%B7",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000094",
+    "genre": "宇宙",
+    "title": "ハッブル宇宙望遠鏡は地球の大気の外から観測する",
+    "teaser": "ハッブル望遠鏡の観測場所は・・・",
+    "detail": "地球周回軌道にあるため、大気による像の揺らぎや一部の波長の吸収を避けられる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%83%E3%83%96%E3%83%AB%E5%AE%87%E5%AE%99%E6%9C%9B%E9%81%A0%E9%8F%A1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000095",
+    "genre": "宇宙",
+    "title": "ジェイムズ・ウェッブ宇宙望遠鏡は主に赤外線を観測する",
+    "teaser": "ウェッブ望遠鏡が得意な光は・・・",
+    "detail": "赤外線観測によって遠方銀河やちりに隠れた天体などを調べるよう設計されている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%82%A4%E3%83%A0%E3%82%BA%E3%83%BB%E3%82%A6%E3%82%A7%E3%83%83%E3%83%96%E5%AE%87%E5%AE%99%E6%9C%9B%E9%81%A0%E9%8F%A1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000096",
+    "genre": "宇宙",
+    "title": "ウェッブ望遠鏡は太陽と地球のL2付近を周回する",
+    "teaser": "ウェッブ望遠鏡の運用場所は・・・",
+    "detail": "地球から太陽と反対側に約150万キロメートル離れたL2付近の軌道を利用する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%82%A7%E3%82%A4%E3%83%A0%E3%82%BA%E3%83%BB%E3%82%A6%E3%82%A7%E3%83%83%E3%83%96%E5%AE%87%E5%AE%99%E6%9C%9B%E9%81%A0%E9%8F%A1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000097",
+    "genre": "宇宙",
+    "title": "静止衛星は赤道上空の円軌道を利用する",
+    "teaser": "地上から止まって見える衛星の仕組みは・・・",
+    "detail": "地球の自転と同じ向き・周期で赤道上空を回ると、地上からほぼ同じ方向に見える。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%9D%99%E6%AD%A2%E8%BB%8C%E9%81%93",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000098",
+    "genre": "宇宙",
+    "title": "ロケットは真空中でも推進できる",
+    "teaser": "空気のない宇宙でロケットが進む理由は・・・",
+    "detail": "推進剤を高速で後方へ排出し、運動量保存に従って機体が反対方向へ加速する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%82%B1%E3%83%83%E3%83%88",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000099",
+    "genre": "宇宙",
+    "title": "宇宙では液体の水が表面張力で球状になりやすい",
+    "teaser": "微小重力下の水滴の形は・・・",
+    "detail": "重力による変形が小さい環境では、表面積を小さくする表面張力の影響が目立つ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E8%A1%A8%E9%9D%A2%E5%BC%B5%E5%8A%9B",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "SPACE-0000100",
+    "genre": "宇宙",
+    "title": "地球の大気は高度とともに薄くなる",
+    "teaser": "宇宙との境界に明確な壁はあるのか・・・",
+    "detail": "大気密度は高度とともに低下し、宇宙空間との間に物理的な壁が存在するわけではない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%83%E3%81%AE%E5%A4%A7%E6%B0%97",
+        "verification": "未確認"
+      }
+    ]
+  }
+]
