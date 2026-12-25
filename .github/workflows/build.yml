@@ -9,7 +9,7 @@ jobs:
     runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
-      - run: test -s Sources/Trivia.json && test -s Sources/TitleBackground.png
+      - run: test -s Sources/TriviaData/02_Space_001.json && test -s Sources/TriviaData/03_EarthNature_001.json && test -s Sources/TitleBackground.png
       - name: Install XcodeGen
         run: |
           set -e
@@ -35,7 +35,23 @@ jobs:
           cp -R build/Build/Products/Release-iphoneos/InfiniteTrivia.app Payload/
           cp Sources/TitleBackground.png Payload/InfiniteTrivia.app/TitleBackground.png
           test -s Payload/InfiniteTrivia.app/TitleBackground.png
-          test -s Payload/InfiniteTrivia.app/Trivia.json
+          mkdir -p Payload/InfiniteTrivia.app/TriviaData Payload/InfiniteTrivia.app/TriviaImages
+          cp Sources/TriviaData/*.json Payload/InfiniteTrivia.app/TriviaData/
+          cp Sources/TriviaImages/*.jpg Payload/InfiniteTrivia.app/TriviaImages/
+          rm -f Payload/InfiniteTrivia.app/Trivia.json
+          python3 - <<'PY'
+          import json, pathlib
+          root = pathlib.Path('Payload/InfiniteTrivia.app')
+          records = [x for p in (root/'TriviaData').glob('*.json') for x in json.loads(p.read_text())]
+          assert len(records) == len({x['id'] for x in records}) == 200
+          images = [name for x in records for name in x.get('comparisonImages', {}).values()]
+          assert len(images) == len(set(images)) == 4
+          for name in images:
+              p = root/'TriviaImages'/name
+              assert p.read_bytes() == (pathlib.Path('Sources/TriviaImages')/name).read_bytes()
+              target = int(name.split('_')[-1].split('KB')[0])*1000
+              assert abs(p.stat().st_size-target) <= 3000, (name,p.stat().st_size)
+          PY
           cmp Sources/TitleBackground.png Payload/InfiniteTrivia.app/TitleBackground.png
           /usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' Payload/InfiniteTrivia.app/Info.plist
           version=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' Payload/InfiniteTrivia.app/Info.plist)
