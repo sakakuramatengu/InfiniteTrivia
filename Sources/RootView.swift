@@ -64,7 +64,7 @@ struct TitleScreen: View {
         GeometryReader { geo in
             ZStack {
                 Color(red: 0.02, green: 0.06, blue: 0.15)
-                if let url = Bundle.main.url(forResource: "TitleBackground", withExtension: "jpg"),
+                if let url = Bundle.main.url(forResource: "TitleBackground", withExtension: "png"),
                    let image = UIImage(contentsOfFile: url.path) {
                     Image(uiImage: image).resizable().scaledToFit().frame(width: geo.size.width, height: geo.size.height)
                 } else {
@@ -87,7 +87,7 @@ struct TitleScreen: View {
             .onTapGesture(perform: onStart)
             .accessibilityElement(children: .combine)
             .accessibilityAddTraits(.isButton)
-            .accessibilityAction(onStart)
+            .accessibilityAction { onStart() }
         }.ignoresSafeArea()
     }
 }

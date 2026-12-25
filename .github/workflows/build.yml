@@ -9,7 +9,7 @@ jobs:
     runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
-      - run: test -s Sources/Trivia.json
+      - run: test -s Sources/Trivia.json && test -s Sources/TitleBackground.png
       - run: brew install xcodegen
       - run: xcodegen generate
       - run: xcodebuild -project InfiniteTrivia.xcodeproj -scheme InfiniteTrivia -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
