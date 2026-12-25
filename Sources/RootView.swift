@@ -9,11 +9,11 @@ struct RootView: View {
             if screen == 0 {
                 TitleScreen { withAnimation(.easeInOut(duration: 0.35)) { screen = 1 } }
                     .transition(.opacity)
-            } else if screen == 1 {
-                menu.transition(.opacity)
             } else {
-                TriviaView(onBack: { withAnimation(.easeInOut(duration: 0.35)) { screen = 1 } })
-                    .transition(.opacity)
+                CurlCard(index: screen - 1, count: 2, ids: ["menu", "cards"], onSelect: { _ in }, gestures: false) { page in
+                    if page == 0 { menu }
+                    else { TriviaView(onBack: { screen = 1 }) }
+                }.transition(.opacity)
             }
         }
     }
@@ -37,7 +37,7 @@ struct RootView: View {
     }
     private func mode(_ title: String, _ english: String, _ detail: String, _ icon: String, _ enabled: Bool = false) -> some View {
         Button {
-            withAnimation(.easeInOut(duration: 0.35)) { screen = 2 }
+            screen = 2
         } label: {
             HStack(spacing: 14) {
                 Image(systemName: icon).font(.title2).frame(width: 36)
