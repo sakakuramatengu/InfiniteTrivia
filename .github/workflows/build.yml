@@ -9,7 +9,7 @@ jobs:
     runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
-      - run: test -s Sources/TriviaData/02_Space_001.json && test -s Sources/TriviaData/03_EarthNature_001.json && test -s Sources/TitleBackground.png
+      - run: test -s 'Sources/TriviaData/[Text]02_Space_001.json' && test -s 'Sources/TriviaData/[Text]03_EarthNature_001.json' && test -s Sources/TitleBackground.png
       - name: Prepare image assets
         run: |
           unzip -o Sources/TriviaImages/InfiniteTrivia_Ver0.3_assets.zip -d Sources/TriviaImages
@@ -20,6 +20,11 @@ jobs:
           rm Sources/TriviaImages/InfiniteTrivia_Ver0.3_assets.zip Sources/Trivia.json
           swift Scripts/CompressImages.swift
           rm Sources/TriviaImages/*KB.jpg
+          for archive in Sources/TriviaImages/'[Images]'*.zip; do
+            [ -f "$archive" ] || continue
+            unzip -o "$archive" -d Sources/TriviaImages
+            rm "$archive"
+          done
       - name: Install XcodeGen
         run: |
           set -e
@@ -49,7 +54,7 @@ jobs:
           cp Sources/TriviaData/*.json Payload/InfiniteTrivia.app/TriviaData/
           cp Sources/TriviaImages/*.jpg Payload/InfiniteTrivia.app/TriviaImages/
           rm -f Payload/InfiniteTrivia.app/Trivia.json
-          rm -f Payload/InfiniteTrivia.app/02_Space_001.json Payload/InfiniteTrivia.app/03_EarthNature_001.json
+          rm -f 'Payload/InfiniteTrivia.app/[Text]02_Space_001.json' 'Payload/InfiniteTrivia.app/[Text]03_EarthNature_001.json'
           rm -f Payload/InfiniteTrivia.app/*.jpg
           python3 - <<'PY'
           import json, pathlib

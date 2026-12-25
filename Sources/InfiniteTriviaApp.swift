@@ -109,7 +109,7 @@ struct TriviaView: View {
 enum TriviaStore {
     static func load() throws -> [Trivia] {
         let urls = (Bundle.main.urls(forResourcesWithExtension: "json", subdirectory: "TriviaData") ?? []) + (Bundle.main.urls(forResourcesWithExtension: "json", subdirectory: nil) ?? [])
-        let selected = urls.filter { $0.lastPathComponent.range(of: #"^[0-9]{2}_[A-Za-z]+_[0-9]{3}\.json$"#, options: .regularExpression) != nil }
+        let selected = urls.filter { $0.lastPathComponent.range(of: #"^\[Text\][0-9]{2}_[A-Za-z]+_[0-9]{3}\.json$"#, options: .regularExpression) != nil }
         let files = selected.isEmpty ? urls.filter { $0.lastPathComponent == "Trivia.json" } : selected
         var seen = Set<String>()
         return try files.sorted { $0.lastPathComponent < $1.lastPathComponent }.flatMap {
