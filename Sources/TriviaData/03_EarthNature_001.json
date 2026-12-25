@@ -151,11 +151,7 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7",
         "verification": "未確認"
       }
-    ],
-    "comparisonImages": {
-      "30": "03_000011_30KB.jpg",
-      "60": "03_000011_60KB.jpg"
-    }
+    ]
   },
   {
     "id": "EARTH-NT-0000012",
@@ -855,7 +851,12 @@
         "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
         "verification": "未確認"
       }
-    ]
+    ],
+    "comparisonImages": {
+      "15": "03_000061_15KB.jpg",
+      "30": "03_000061_30KB.jpg",
+      "60": "03_000061_60KB.jpg"
+    }
   },
   {
     "id": "EARTH-NT-0000062",
