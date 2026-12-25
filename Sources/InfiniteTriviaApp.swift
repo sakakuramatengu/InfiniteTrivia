@@ -139,11 +139,12 @@ struct CurlCard<Content: View>: UIViewControllerRepresentable {
     let count: Int
     let ids: [String]
     let onSelect: (Int) -> Void
+    var gestures = true
     @ViewBuilder let content: (Int) -> Content
     func makeCoordinator() -> Coordinator { Coordinator(self) }
     func makeUIViewController(context: Context) -> UIPageViewController {
         let vc = UIPageViewController(transitionStyle: .pageCurl, navigationOrientation: .horizontal, options: [.spineLocation: UIPageViewController.SpineLocation.min.rawValue])
-        vc.dataSource = context.coordinator
+        vc.dataSource = gestures ? context.coordinator : nil
         vc.delegate = context.coordinator
         vc.isDoubleSided = false
         vc.setViewControllers([context.coordinator.page(index)], direction: .forward, animated: false)
@@ -158,7 +159,7 @@ struct CurlCard<Content: View>: UIViewControllerRepresentable {
         if changed || old != index {
             c.busy = true
             vc.setViewControllers([c.page(index)], direction: index >= old ? .forward : .reverse, animated: !changed) { _ in c.busy = false }
-        } else if let host = vc.viewControllers?.first as? UIHostingController<Content> {
+        } else if gestures, let host = vc.viewControllers?.first as? UIHostingController<Content> {
             host.rootView = content(index)
         }
     }
