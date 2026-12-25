@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main, dev/ver0.4]
-    paths: ['Sources/**', 'project.yml', '.github/workflows/build.yml']
+    paths: ['Sources/**', 'Scripts/**', 'project.yml', '.github/workflows/build.yml']
 jobs:
   build:
     runs-on: macos-15-intel
