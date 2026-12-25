@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "EARTH-NT-0000001",
+    "genre": "地球・自然",
+    "title": "地球は完全な球体ではない",
+    "teaser": "地球は完全な球体ではない。その仕組みは？",
+    "detail": "自転の影響で赤道付近が膨らみ、極方向にややつぶれている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000002",
+    "genre": "地球・自然",
+    "title": "地球の中心には内核がある",
+    "teaser": "地球の中心には内核がある。その仕組みは？",
+    "detail": "内核は主に鉄からなる固体と考えられている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000003",
+    "genre": "地球・自然",
+    "title": "外核は液体である",
+    "teaser": "外核は液体である。その仕組みは？",
+    "detail": "液体の金属が流動し、地球磁場の生成に関係する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000004",
+    "genre": "地球・自然",
+    "title": "地球の地殻は厚さが一定ではない",
+    "teaser": "地球の地殻は厚さが一定ではない。その仕組みは？",
+    "detail": "一般に海洋地殻は大陸地殻より薄い。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000005",
+    "genre": "地球・自然",
+    "title": "マントルはゆっくり変形する",
+    "teaser": "マントルはゆっくり変形する。その仕組みは？",
+    "detail": "固体の岩石でも長い時間尺度では流動できる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000006",
+    "genre": "地球・自然",
+    "title": "地球の自転軸は傾いている",
+    "teaser": "地球の自転軸は傾いている。その仕組みは？",
+    "detail": "公転面に垂直な方向から約23.4度傾いている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000007",
+    "genre": "地球・自然",
+    "title": "地球の公転軌道は楕円である",
+    "teaser": "地球の公転軌道は楕円である。その仕組みは？",
+    "detail": "太陽との距離は一年を通じて変化する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000008",
+    "genre": "地球・自然",
+    "title": "地球の磁極は移動する",
+    "teaser": "地球の磁極は移動する。その仕組みは？",
+    "detail": "内部の流体運動に伴って磁場の分布が変化する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000009",
+    "genre": "地球・自然",
+    "title": "地球の表面の約7割は水に覆われる",
+    "teaser": "地球の表面の約7割は水に覆われる。その仕組みは？",
+    "detail": "海洋が地表面積の大部分を占める。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000010",
+    "genre": "地球・自然",
+    "title": "地球の年齢は約46億年",
+    "teaser": "地球の年齢は約46億年。その仕組みは？",
+    "detail": "隕石などの放射年代測定から推定されている。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000011",
+    "genre": "地球・自然",
+    "title": "海が青く見える理由",
+    "teaser": "海が青く見える理由。その仕組みは？",
+    "detail": "水は赤い波長の光を比較的強く吸収し、青い光が残りやすい。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7",
+        "verification": "未確認"
+      }
+    ],
+    "comparisonImages": {
+      "30": "03_000011_30KB.jpg",
+      "60": "03_000011_60KB.jpg"
+    }
+  },
+  {
+    "id": "EARTH-NT-0000012",
+    "genre": "地球・自然",
+    "title": "海水の塩分は一定ではない",
+    "teaser": "海水の塩分は一定ではない。その仕組みは？",
+    "detail": "蒸発や降水、河川水の流入などで変化する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000013",
+    "genre": "地球・自然",
+    "title": "深海には太陽光がほとんど届かない",
+    "teaser": "深海には太陽光がほとんど届かない。その仕組みは？",
+    "detail": "水中で光が吸収されるため深くなるほど暗くなる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000014",
+    "genre": "地球・自然",
+    "title": "海水は真水より低温で凍る",
+    "teaser": "海水は真水より低温で凍る。その仕組みは？",
+    "detail": "溶けた塩類が凝固点を下げる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000015",
+    "genre": "地球・自然",
+    "title": "海には深層循環がある",
+    "teaser": "海には深層循環がある。その仕組みは？",
+    "detail": "水温と塩分による密度差などが海水の循環に関わる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000016",
+    "genre": "地球・自然",
+    "title": "海面は完全に平らではない",
+    "teaser": "海面は完全に平らではない。その仕組みは？",
+    "detail": "重力分布や海流などにより高さが異なる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000017",
+    "genre": "地球・自然",
+    "title": "海底にも山脈がある",
+    "teaser": "海底にも山脈がある。その仕組みは？",
+    "detail": "中央海嶺は海底に連なる大規模な山脈である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000018",
+    "genre": "地球・自然",
+    "title": "海溝はプレート境界に多い",
+    "teaser": "海溝はプレート境界に多い。その仕組みは？",
+    "detail": "海洋プレートが沈み込む場所などに形成される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000019",
+    "genre": "地球・自然",
+    "title": "潮汐には太陽も関係する",
+    "teaser": "潮汐には太陽も関係する。その仕組みは？",
+    "detail": "月だけでなく太陽の引力も潮汐を生じさせる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000020",
+    "genre": "地球・自然",
+    "title": "大潮は新月と満月の頃に起きる",
+    "teaser": "大潮は新月と満月の頃に起きる。その仕組みは？",
+    "detail": "太陽と月の潮汐作用が重なりやすくなる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000021",
+    "genre": "地球・自然",
+    "title": "雲は水蒸気そのものではない",
+    "teaser": "雲は水蒸気そのものではない。その仕組みは？",
+    "detail": "目に見える雲は微小な水滴や氷晶からなる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%97%E8%B1%A1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000022",
+    "genre": "地球・自然",
+    "title": "霧は地表近くにできる雲に似ている",
+    "teaser": "霧は地表近くにできる雲に似ている。その仕組みは？",
+    "detail": "空気中に微小な水滴などが浮遊して視界を悪くする。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%97%E8%B1%A1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000023",
+    "genre": "地球・自然",
+    "title": "雷鳴は空気の急膨張で生じる",
+    "teaser": "雷鳴は空気の急膨張で生じる。その仕組みは？",
+    "detail": "放電で空気が急激に加熱され衝撃波が発生する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%97%E8%B1%A1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000024",
+    "genre": "地球・自然",
+    "title": "虹は太陽と反対側に見える",
+    "teaser": "虹は太陽と反対側に見える。その仕組みは？",
+    "detail": "水滴内での屈折と反射によって光が分かれる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%97%E8%B1%A1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000025",
+    "genre": "地球・自然",
+    "title": "副虹は色の順番が逆になる",
+    "teaser": "副虹は色の順番が逆になる。その仕組みは？",
+    "detail": "水滴内で主虹より一回多く反射する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%97%E8%B1%A1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000026",
+    "genre": "地球・自然",
+    "title": "雹は積乱雲の中で成長する",
+    "teaser": "雹は積乱雲の中で成長する。その仕組みは？",
+    "detail": "強い上昇気流と過冷却水滴が氷粒の成長に関係する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%97%E8%B1%A1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000027",
+    "genre": "地球・自然",
+    "title": "露は空気中の水分から生じる",
+    "teaser": "露は空気中の水分から生じる。その仕組みは？",
+    "detail": "冷えた物体の表面で水蒸気が凝結する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%97%E8%B1%A1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000028",
+    "genre": "地球・自然",
+    "title": "霜は氷の結晶である",
+    "teaser": "霜は氷の結晶である。その仕組みは？",
+    "detail": "冷たい表面に水蒸気が氷として付着することなどで形成される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%97%E8%B1%A1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000029",
+    "genre": "地球・自然",
+    "title": "台風の目は比較的風が弱い",
+    "teaser": "台風の目は比較的風が弱い。その仕組みは？",
+    "detail": "中心部には下降気流が生じることがある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%97%E8%B1%A1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000030",
+    "genre": "地球・自然",
+    "title": "海風は昼間に吹きやすい",
+    "teaser": "海風は昼間に吹きやすい。その仕組みは？",
+    "detail": "陸と海の温まり方の違いで気圧差が生じる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%97%E8%B1%A1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000031",
+    "genre": "地球・自然",
+    "title": "花崗岩は地下でゆっくり冷える",
+    "teaser": "花崗岩は地下でゆっくり冷える。その仕組みは？",
+    "detail": "マグマが地下で固まり、比較的大きな結晶が成長する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E7%9F%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000032",
+    "genre": "地球・自然",
+    "title": "玄武岩は火山岩の一種",
+    "teaser": "玄武岩は火山岩の一種。その仕組みは？",
+    "detail": "比較的シリカの少ないマグマから形成される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E7%9F%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000033",
+    "genre": "地球・自然",
+    "title": "軽石には多数の穴がある",
+    "teaser": "軽石には多数の穴がある。その仕組みは？",
+    "detail": "マグマ中の気体が抜けた跡などが残る。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E7%9F%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000034",
+    "genre": "地球・自然",
+    "title": "黒曜石は天然のガラスである",
+    "teaser": "黒曜石は天然のガラスである。その仕組みは？",
+    "detail": "溶岩が急冷され結晶化が十分進まないことでできる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E7%9F%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000035",
+    "genre": "地球・自然",
+    "title": "砂岩は砂粒が固まった岩石",
+    "teaser": "砂岩は砂粒が固まった岩石。その仕組みは？",
+    "detail": "堆積した砂が圧密や膠結を受けて形成される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E7%9F%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000036",
+    "genre": "地球・自然",
+    "title": "石灰岩は炭酸カルシウムを主成分とする",
+    "teaser": "石灰岩は炭酸カルシウムを主成分とする。その仕組みは？",
+    "detail": "生物の殻などが起源となる場合もある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E7%9F%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000037",
+    "genre": "地球・自然",
+    "title": "大理石は石灰岩などが変成した岩石",
+    "teaser": "大理石は石灰岩などが変成した岩石。その仕組みは？",
+    "detail": "熱や圧力で鉱物が再結晶する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E7%9F%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000038",
+    "genre": "地球・自然",
+    "title": "片麻岩には縞模様が見られる",
+    "teaser": "片麻岩には縞模様が見られる。その仕組みは？",
+    "detail": "変成作用で鉱物の分布が帯状になることがある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E7%9F%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000039",
+    "genre": "地球・自然",
+    "title": "岩石は循環する",
+    "teaser": "岩石は循環する。その仕組みは？",
+    "detail": "風化、堆積、変成、溶融などを通じて別の岩石へ変化する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E7%9F%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000040",
+    "genre": "地球・自然",
+    "title": "化石は堆積岩に多く見つかる",
+    "teaser": "化石は堆積岩に多く見つかる。その仕組みは？",
+    "detail": "生物の遺骸や痕跡が堆積物に保存されることがある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E7%9F%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000041",
+    "genre": "地球・自然",
+    "title": "マグマと溶岩は呼び分けられる",
+    "teaser": "マグマと溶岩は呼び分けられる。その仕組みは？",
+    "detail": "地下の溶融物をマグマ、地表に出たものを溶岩と呼ぶ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E5%B1%B1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000042",
+    "genre": "地球・自然",
+    "title": "火山灰は燃えかすではない",
+    "teaser": "火山灰は燃えかすではない。その仕組みは？",
+    "detail": "噴火で生じる細かな岩石や火山ガラスの破片である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E5%B1%B1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000043",
+    "genre": "地球・自然",
+    "title": "カルデラは大規模な凹地である",
+    "teaser": "カルデラは大規模な凹地である。その仕組みは？",
+    "detail": "噴火後の地下の空洞化に伴う陥没などで形成される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E5%B1%B1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000044",
+    "genre": "地球・自然",
+    "title": "盾状火山はなだらかな形になりやすい",
+    "teaser": "盾状火山はなだらかな形になりやすい。その仕組みは？",
+    "detail": "流動性の高い溶岩が広がって積み重なる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E5%B1%B1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000045",
+    "genre": "地球・自然",
+    "title": "成層火山は噴出物が積み重なる",
+    "teaser": "成層火山は噴出物が積み重なる。その仕組みは？",
+    "detail": "溶岩や火砕物などが繰り返し堆積する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E5%B1%B1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000046",
+    "genre": "地球・自然",
+    "title": "海底でも噴火が起きる",
+    "teaser": "海底でも噴火が起きる。その仕組みは？",
+    "detail": "海底のプレート境界やホットスポットなどに火山がある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E5%B1%B1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000047",
+    "genre": "地球・自然",
+    "title": "枕状溶岩は水中で形成される",
+    "teaser": "枕状溶岩は水中で形成される。その仕組みは？",
+    "detail": "溶岩の表面が急冷され丸みのある形になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E5%B1%B1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000048",
+    "genre": "地球・自然",
+    "title": "火山ガスには水蒸気が含まれる",
+    "teaser": "火山ガスには水蒸気が含まれる。その仕組みは？",
+    "detail": "マグマから放出される気体の主要成分の一つである。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E5%B1%B1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000049",
+    "genre": "地球・自然",
+    "title": "間欠泉は周期的に熱水を噴出する",
+    "teaser": "間欠泉は周期的に熱水を噴出する。その仕組みは？",
+    "detail": "地下の水が加熱され圧力変化によって噴出する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E5%B1%B1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000050",
+    "genre": "地球・自然",
+    "title": "温泉は火山のない地域にもある",
+    "teaser": "温泉は火山のない地域にもある。その仕組みは？",
+    "detail": "地下深部の熱などによって水が温められる場合がある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E5%B1%B1",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000051",
+    "genre": "地球・自然",
+    "title": "P波はS波より速い",
+    "teaser": "P波はS波より速い。その仕組みは？",
+    "detail": "一般に同じ媒質では縦波のP波が先に到達する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E9%9C%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000052",
+    "genre": "地球・自然",
+    "title": "S波は液体中を伝わらない",
+    "teaser": "S波は液体中を伝わらない。その仕組みは？",
+    "detail": "液体は静的なせん断力を支えられない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E9%9C%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000053",
+    "genre": "地球・自然",
+    "title": "震源と震央は異なる",
+    "teaser": "震源と震央は異なる。その仕組みは？",
+    "detail": "震央は地下の震源の真上にある地表の地点である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E9%9C%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000054",
+    "genre": "地球・自然",
+    "title": "震度とマグニチュードは異なる",
+    "teaser": "震度とマグニチュードは異なる。その仕組みは？",
+    "detail": "震度は地点の揺れ、マグニチュードは地震の規模を表す。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E9%9C%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000055",
+    "genre": "地球・自然",
+    "title": "余震は本震の後に起きる",
+    "teaser": "余震は本震の後に起きる。その仕組みは？",
+    "detail": "断層周辺の応力変化などに伴って地震が続くことがある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E9%9C%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000056",
+    "genre": "地球・自然",
+    "title": "津波は海底地震以外でも起きる",
+    "teaser": "津波は海底地震以外でも起きる。その仕組みは？",
+    "detail": "海底地滑りや火山活動などでも水が大きく変位することがある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E9%9C%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000057",
+    "genre": "地球・自然",
+    "title": "液状化は水を含む砂地盤で起きやすい",
+    "teaser": "液状化は水を含む砂地盤で起きやすい。その仕組みは？",
+    "detail": "揺れで間隙水圧が上昇し地盤の強度が低下する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E9%9C%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000058",
+    "genre": "地球・自然",
+    "title": "断層には複数の型がある",
+    "teaser": "断層には複数の型がある。その仕組みは？",
+    "detail": "ずれの方向により正断層、逆断層、横ずれ断層などに分類される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E9%9C%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000059",
+    "genre": "地球・自然",
+    "title": "地震波で地球内部を調べられる",
+    "teaser": "地震波で地球内部を調べられる。その仕組みは？",
+    "detail": "波の速度や伝わり方から内部構造を推定する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E9%9C%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000060",
+    "genre": "地球・自然",
+    "title": "地震の揺れは地盤によって異なる",
+    "teaser": "地震の揺れは地盤によって異なる。その仕組みは？",
+    "detail": "柔らかい堆積層などで特定の周期の揺れが増幅されることがある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E9%9C%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000061",
+    "genre": "地球・自然",
+    "title": "川は流域から水を集める",
+    "teaser": "川は流域から水を集める。その仕組みは？",
+    "detail": "降水が地表や地下を通じて河川へ流入する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000062",
+    "genre": "地球・自然",
+    "title": "分水界は流域を分ける境界",
+    "teaser": "分水界は流域を分ける境界。その仕組みは？",
+    "detail": "尾根などを境に水が異なる河川へ流れる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000063",
+    "genre": "地球・自然",
+    "title": "蛇行する川は流路を変える",
+    "teaser": "蛇行する川は流路を変える。その仕組みは？",
+    "detail": "外側の侵食と内側の堆積などによって形が変化する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000064",
+    "genre": "地球・自然",
+    "title": "三日月湖は蛇行跡にできる",
+    "teaser": "三日月湖は蛇行跡にできる。その仕組みは？",
+    "detail": "川の曲がった部分が本流から切り離されて残る。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000065",
+    "genre": "地球・自然",
+    "title": "扇状地は山地の出口にできやすい",
+    "teaser": "扇状地は山地の出口にできやすい。その仕組みは？",
+    "detail": "流れが広がり運ばれた砂礫が堆積する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000066",
+    "genre": "地球・自然",
+    "title": "三角州は河口付近に形成される",
+    "teaser": "三角州は河口付近に形成される。その仕組みは？",
+    "detail": "河川の運搬物が堆積し陸地が広がる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000067",
+    "genre": "地球・自然",
+    "title": "滝は後退することがある",
+    "teaser": "滝は後退することがある。その仕組みは？",
+    "detail": "滝の下部などが侵食され上流側へ移動する場合がある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000068",
+    "genre": "地球・自然",
+    "title": "河岸段丘は過去の川の高さを示す",
+    "teaser": "河岸段丘は過去の川の高さを示す。その仕組みは？",
+    "detail": "河川が下方へ侵食することで以前の平坦面が残る。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000069",
+    "genre": "地球・自然",
+    "title": "地下水も河川に流入する",
+    "teaser": "地下水も河川に流入する。その仕組みは？",
+    "detail": "降水のない時期にも川の流れを支えることがある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000070",
+    "genre": "地球・自然",
+    "title": "川の水は土砂を運ぶ",
+    "teaser": "川の水は土砂を運ぶ。その仕組みは？",
+    "detail": "流速などに応じて粒子が浮遊したり河床を移動したりする。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000071",
+    "genre": "地球・自然",
+    "title": "氷河は自らの重みで流れる",
+    "teaser": "氷河は自らの重みで流れる。その仕組みは？",
+    "detail": "積雪が圧縮された氷の塊が変形や滑動によって移動する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E6%B2%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000072",
+    "genre": "地球・自然",
+    "title": "氷河はU字谷を作る",
+    "teaser": "氷河はU字谷を作る。その仕組みは？",
+    "detail": "谷底と側面が氷河によって侵食される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E6%B2%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000073",
+    "genre": "地球・自然",
+    "title": "モレーンは氷河が運んだ堆積物",
+    "teaser": "モレーンは氷河が運んだ堆積物。その仕組みは？",
+    "detail": "氷河の縁や末端などに岩屑が残される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E6%B2%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000074",
+    "genre": "地球・自然",
+    "title": "フィヨルドは氷河地形に海水が入ったもの",
+    "teaser": "フィヨルドは氷河地形に海水が入ったもの。その仕組みは？",
+    "detail": "氷河が深く削った谷が海に沈んで形成される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E6%B2%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000075",
+    "genre": "地球・自然",
+    "title": "氷山は大部分が水面下にある",
+    "teaser": "氷山は大部分が水面下にある。その仕組みは？",
+    "detail": "氷と海水の密度差によって一部だけが水上に出る。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E6%B2%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000076",
+    "genre": "地球・自然",
+    "title": "海氷と氷山は起源が異なる",
+    "teaser": "海氷と氷山は起源が異なる。その仕組みは？",
+    "detail": "海氷は海水が凍り、氷山は主に陸上の氷から分離する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E6%B2%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000077",
+    "genre": "地球・自然",
+    "title": "氷河には割れ目ができる",
+    "teaser": "氷河には割れ目ができる。その仕組みは？",
+    "detail": "流動速度の差などによる引張応力でクレバスが形成される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E6%B2%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000078",
+    "genre": "地球・自然",
+    "title": "永久凍土は二年以上凍った地盤",
+    "teaser": "永久凍土は二年以上凍った地盤。その仕組みは？",
+    "detail": "地温が連続して二年以上摂氏零度以下に保たれる地盤を指す。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E6%B2%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000079",
+    "genre": "地球・自然",
+    "title": "氷床は大陸規模の氷の塊",
+    "teaser": "氷床は大陸規模の氷の塊。その仕組みは？",
+    "detail": "現在は南極とグリーンランドに大規模な氷床がある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E6%B2%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000080",
+    "genre": "地球・自然",
+    "title": "氷河の氷には過去の空気が残る",
+    "teaser": "氷河の氷には過去の空気が残る。その仕組みは？",
+    "detail": "雪が氷になる際に閉じ込められた気泡から過去の大気を調べられる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E6%B2%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000081",
+    "genre": "地球・自然",
+    "title": "砂漠は暑い場所とは限らない",
+    "teaser": "砂漠は暑い場所とは限らない。その仕組みは？",
+    "detail": "降水が少ない地域には寒冷な砂漠も存在する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E6%BC%A0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000082",
+    "genre": "地球・自然",
+    "title": "砂漠のすべてが砂丘ではない",
+    "teaser": "砂漠のすべてが砂丘ではない。その仕組みは？",
+    "detail": "岩石や礫に覆われた地表も広く存在する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E6%BC%A0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000083",
+    "genre": "地球・自然",
+    "title": "砂丘は風で移動する",
+    "teaser": "砂丘は風で移動する。その仕組みは？",
+    "detail": "風上側から運ばれた砂が風下側に堆積する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E6%BC%A0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000084",
+    "genre": "地球・自然",
+    "title": "バルハンは三日月形の砂丘",
+    "teaser": "バルハンは三日月形の砂丘。その仕組みは？",
+    "detail": "一定方向の風と限られた砂の供給などで形成される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E6%BC%A0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000085",
+    "genre": "地球・自然",
+    "title": "オアシスには地下水が関係する",
+    "teaser": "オアシスには地下水が関係する。その仕組みは？",
+    "detail": "乾燥地域でも湧水などにより水を得られる場所がある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E6%BC%A0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000086",
+    "genre": "地球・自然",
+    "title": "乾燥地にも洪水が起きる",
+    "teaser": "乾燥地にも洪水が起きる。その仕組みは？",
+    "detail": "短時間の強い降雨で急激な流出が生じることがある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E6%BC%A0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000087",
+    "genre": "地球・自然",
+    "title": "塩湖は流出口のない盆地にできやすい",
+    "teaser": "塩湖は流出口のない盆地にできやすい。その仕組みは？",
+    "detail": "蒸発により溶けた塩類が濃縮される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E6%BC%A0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000088",
+    "genre": "地球・自然",
+    "title": "砂漠では昼夜の気温差が大きいことがある",
+    "teaser": "砂漠では昼夜の気温差が大きいことがある。その仕組みは？",
+    "detail": "乾燥した空気や少ない雲が放射冷却などに関係する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E6%BC%A0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000089",
+    "genre": "地球・自然",
+    "title": "風食で岩が削られる",
+    "teaser": "風食で岩が削られる。その仕組みは？",
+    "detail": "風が運ぶ砂粒などが岩の表面を摩耗させる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E6%BC%A0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000090",
+    "genre": "地球・自然",
+    "title": "レスは風で運ばれた細粒堆積物",
+    "teaser": "レスは風で運ばれた細粒堆積物。その仕組みは？",
+    "detail": "主にシルト粒子が堆積して形成される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A0%82%E6%BC%A0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000091",
+    "genre": "地球・自然",
+    "title": "大気の大部分は窒素である",
+    "teaser": "大気の大部分は窒素である。その仕組みは？",
+    "detail": "乾燥空気の体積の約78パーセントを窒素が占める。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B0%97",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000092",
+    "genre": "地球・自然",
+    "title": "酸素は大気の約21パーセント",
+    "teaser": "酸素は大気の約21パーセント。その仕組みは？",
+    "detail": "乾燥空気の体積比でおよそ五分の一である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B0%97",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000093",
+    "genre": "地球・自然",
+    "title": "対流圏では多くの気象現象が起きる",
+    "teaser": "対流圏では多くの気象現象が起きる。その仕組みは？",
+    "detail": "大気の最下層で水蒸気の多くが存在する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B0%97",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000094",
+    "genre": "地球・自然",
+    "title": "オゾン層は紫外線を吸収する",
+    "teaser": "オゾン層は紫外線を吸収する。その仕組みは？",
+    "detail": "成層圏のオゾンは有害な紫外線の一部を吸収する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B0%97",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000095",
+    "genre": "地球・自然",
+    "title": "気圧は高度とともに低下する",
+    "teaser": "気圧は高度とともに低下する。その仕組みは？",
+    "detail": "上にある空気の重さが少なくなるためである。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B0%97",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000096",
+    "genre": "地球・自然",
+    "title": "空が青く見えるのは光の散乱による",
+    "teaser": "空が青く見えるのは光の散乱による。その仕組みは？",
+    "detail": "短い波長の光は空気分子によって強く散乱される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B0%97",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000097",
+    "genre": "地球・自然",
+    "title": "夕焼けが赤いのは光の経路が長いため",
+    "teaser": "夕焼けが赤いのは光の経路が長いため。その仕組みは？",
+    "detail": "短波長の光が散乱され直達光に赤い成分が残りやすい。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B0%97",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000098",
+    "genre": "地球・自然",
+    "title": "蜃気楼は光の屈折で生じる",
+    "teaser": "蜃気楼は光の屈折で生じる。その仕組みは？",
+    "detail": "温度差による空気の屈折率の変化が像をゆがめる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B0%97",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000099",
+    "genre": "地球・自然",
+    "title": "オーロラは大気の発光現象",
+    "teaser": "オーロラは大気の発光現象。その仕組みは？",
+    "detail": "高エネルギー粒子が大気中の原子や分子を励起する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B0%97",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "EARTH-NT-0000100",
+    "genre": "地球・自然",
+    "title": "ジェット気流は上空の強い風",
+    "teaser": "ジェット気流は上空の強い風。その仕組みは？",
+    "detail": "中緯度などの上空に帯状の強風域が形成される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B0%97",
+        "verification": "未確認"
+      }
+    ]
+  }
+]
