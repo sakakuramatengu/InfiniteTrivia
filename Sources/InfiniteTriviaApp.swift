@@ -14,6 +14,7 @@ struct Trivia: Codable, Identifiable {
     let detail: String
     let sources: [Source]
     let comparisonImages: [String: String]?
+    let imageName: String?
 }
 @main struct InfiniteTriviaApp: App {
     var body: some Scene { WindowGroup { RootView() } }
@@ -22,6 +23,8 @@ struct TriviaView: View {
     var onBack: () -> Void = {}
     @AppStorage("readIDs") private var readIDs = ""
     @AppStorage("currentID") private var currentID = ""
+    @AppStorage("selectedGenre") private var genre = "全ジャンル"
+    @State private var allItems: [Trivia] = []
     @State private var items: [Trivia] = []
     @State private var index = 0
     @State private var error = ""
@@ -35,13 +38,15 @@ struct TriviaView: View {
                     Text(error.isEmpty ? "読み込み中" : error)
                 } else {
                     let item = items[index]
-                    HStack { Text(item.genre); Spacer(); Text("既読 \(seen.count) / \(items.count)") }
+                    HStack { Text(item.genre); Spacer(); Text("既読 \(items.filter { seen.contains($0.id) }.count) / \(items.count)") }
                         .font(.subheadline).foregroundStyle(.secondary)
-                    ProgressView(value: Double(seen.count), total: Double(items.count))
+                    ProgressView(value: Double(items.filter { seen.contains($0.id) }.count), total: Double(items.count))
+                    CurlCard(index: index, count: items.count, ids: items.map(\.id), onSelect: { select($0) }) { page in
+                        let item = items[page]
                     ScrollView {
                         VStack(alignment: .leading, spacing: 20) {
+                            if let name = item.imageName { SharedImageView(name: name) }
                             Text(item.title).font(.title2.bold())
-                            if let images = item.comparisonImages { ComparisonImageView(images: images).id(item.id) }
                             Divider()
                             Text(item.detail).font(.body)
                             Divider()
@@ -54,7 +59,8 @@ struct TriviaView: View {
                                 }
                             }
                         }.frame(maxWidth: .infinity, alignment: .leading).padding(20)
-                    }.id(item.id).background(Color(uiColor: .secondarySystemBackground), in: RoundedRectangle(cornerRadius: 20))
+                    }.background(Color(uiColor: .secondarySystemBackground), in: RoundedRectangle(cornerRadius: 20))
+                    }
                     HStack {
                         Button { select(index - 1) } label: { Label("前へ", systemImage: "chevron.left") }.disabled(index == 0)
                         Spacer()
@@ -65,18 +71,24 @@ struct TriviaView: View {
                     Text("試験データ・出典未確認の項目を含みます").font(.caption2).foregroundStyle(.secondary)
                 }
             }.padding().navigationTitle("無限雑学")
-                .toolbar { ToolbarItem(placement: .navigationBarLeading) { Button(action: onBack) { Label("メニュー", systemImage: "chevron.left") } }; ToolbarItem(placement: .navigationBarTrailing) { Menu { Button("既読をリセット", role: .destructive) { reset = true } } label: { Image(systemName: "gearshape") } } }
+                .toolbar { ToolbarItem(placement: .navigationBarLeading) { Button(action: onBack) { Label("メニュー", systemImage: "chevron.left") } }; ToolbarItem(placement: .navigationBarTrailing) { Menu { Picker("ジャンル", selection: $genre) { Text("全ジャンル").tag("全ジャンル"); ForEach(Array(Set(allItems.map(\.genre))).sorted(), id: \.self) { g in Text("\(g)（\(allItems.filter { $0.genre == g }.count)件）").tag(g) } }; Button("既読をリセット", role: .destructive) { reset = true } } label: { Image(systemName: "gearshape") } } }
                 .alert("URLをコピーしました", isPresented: $copied) { Button("OK", role: .cancel) {} }
                 .confirmationDialog("既読をリセットしますか？", isPresented: $reset) { Button("リセット", role: .destructive) { readIDs = ""; if !items.isEmpty { select(0) } } }
-                .task { load() }
+                .task { load() }.onChange(of: genre) { _ in applyGenre() }
         }
     }
     private func load() {
         guard items.isEmpty else { return }
         do {
-            items = try TriviaStore.load()
-            if !items.isEmpty { select(items.firstIndex(where: { $0.id == currentID }) ?? 0) }
+            allItems = try TriviaStore.load()
+            applyGenre()
         } catch { self.error = "データ読み込みエラー: \(error.localizedDescription)" }
+    }
+    private func applyGenre() {
+        let previous = currentID
+        items = genre == "全ジャンル" ? allItems : allItems.filter { $0.genre == genre }
+        index = 0
+        if !items.isEmpty { select(items.firstIndex(where: { $0.id == previous }) ?? 0) }
     }
     private func select(_ i: Int) {
         guard items.indices.contains(i) else { return }
@@ -105,38 +117,73 @@ enum TriviaStore {
         }.filter { seen.insert($0.id).inserted }
     }
 }
-struct ComparisonImageView: View {
-    let images: [String: String]
-    @State private var quality = "30"
+struct SharedImageView: View {
+    let name: String
     @State private var expanded = false
     private var image: UIImage? {
-        guard let name = images[quality] else { return nil }
-        let url = Bundle.main.resourceURL?.appendingPathComponent("TriviaImages").appendingPathComponent(name)
-        if let url = url, let image = UIImage(contentsOfFile: url.path) { return image }
-        return nil
+        guard let url = Bundle.main.resourceURL?.appendingPathComponent("TriviaImages").appendingPathComponent(name) else { return nil }
+        return UIImage(contentsOfFile: url.path)
     }
     var body: some View {
-        VStack {
-            if let image = image {
-                Button { expanded = true } label: {
-                    Image(uiImage: image).resizable().scaledToFit().frame(maxHeight: 240)
-                }.buttonStyle(.plain)
-            } else { Text("画像未収録").foregroundStyle(.secondary) }
-            Picker("画像容量", selection: $quality) {
-                Text("15KB").tag("15")
-                Text("30KB").tag("30")
-                Text("60KB").tag("60")
-            }.pickerStyle(.segmented)
-        }.sheet(isPresented: $expanded) {
-            VStack {
-                Button("閉じる") { expanded = false }.padding()
-                if let image = image { Image(uiImage: image).resizable().scaledToFit() }
-                Picker("画像容量", selection: $quality) {
-                    Text("15KB").tag("15")
-                Text("30KB").tag("30")
-                    Text("60KB").tag("60")
-                }.pickerStyle(.segmented).padding()
+        if let image = image {
+            Button { expanded = true } label: {
+                Image(uiImage: image).resizable().scaledToFit().frame(maxWidth: .infinity).frame(maxHeight: 240)
+            }.buttonStyle(.plain).sheet(isPresented: $expanded) {
+                VStack { Button("閉じる") { expanded = false }.padding(); Image(uiImage: image).resizable().scaledToFit() }
             }
+        }
+    }
+}
+struct CurlCard<Content: View>: UIViewControllerRepresentable {
+    let index: Int
+    let count: Int
+    let ids: [String]
+    let onSelect: (Int) -> Void
+    @ViewBuilder let content: (Int) -> Content
+    func makeCoordinator() -> Coordinator { Coordinator(self) }
+    func makeUIViewController(context: Context) -> UIPageViewController {
+        let vc = UIPageViewController(transitionStyle: .pageCurl, navigationOrientation: .horizontal, options: [.spineLocation: UIPageViewController.SpineLocation.min.rawValue])
+        vc.dataSource = context.coordinator
+        vc.delegate = context.coordinator
+        vc.isDoubleSided = false
+        vc.setViewControllers([context.coordinator.page(index)], direction: .forward, animated: false)
+        return vc
+    }
+    func updateUIViewController(_ vc: UIPageViewController, context: Context) {
+        let c = context.coordinator
+        let changed = c.parent.ids != ids
+        c.parent = self
+        guard !c.busy else { return }
+        let old = vc.viewControllers?.first?.view.tag ?? index
+        if changed || old != index {
+            c.busy = true
+            vc.setViewControllers([c.page(index)], direction: index >= old ? .forward : .reverse, animated: !changed) { _ in c.busy = false }
+        } else if let host = vc.viewControllers?.first as? UIHostingController<Content> {
+            host.rootView = content(index)
+        }
+    }
+    class Coordinator: NSObject, UIPageViewControllerDataSource, UIPageViewControllerDelegate {
+        var parent: CurlCard
+        var busy = false
+        init(_ parent: CurlCard) { self.parent = parent }
+        func page(_ i: Int) -> UIViewController {
+            let host = UIHostingController(rootView: parent.content(i))
+            host.view.tag = i
+            host.view.backgroundColor = .secondarySystemBackground
+            return host
+        }
+        func pageViewController(_ vc: UIPageViewController, viewControllerBefore v: UIViewController) -> UIViewController? {
+            let i = v.view.tag - 1
+            return i >= 0 && i < parent.count ? page(i) : nil
+        }
+        func pageViewController(_ vc: UIPageViewController, viewControllerAfter v: UIViewController) -> UIViewController? {
+            let i = v.view.tag + 1
+            return i < parent.count ? page(i) : nil
+        }
+        func pageViewController(_ vc: UIPageViewController, willTransitionTo pendingViewControllers: [UIViewController]) { busy = true }
+        func pageViewController(_ vc: UIPageViewController, didFinishAnimating finished: Bool, previousViewControllers: [UIViewController], transitionCompleted completed: Bool) {
+            busy = false
+            if completed, let i = vc.viewControllers?.first?.view.tag { parent.onSelect(i) }
         }
     }
 }
