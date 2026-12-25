@@ -844,7 +844,7 @@
     "genre": "地球・自然",
     "title": "川は流域から水を集める",
     "teaser": "川は流域から水を集める。その仕組みは？",
-    "detail": "降水が地表や地下を通じて河川へ流入する。",
+    "detail": "川の近くに降った雨だけでなく、周囲の山や森林に降った雨や雪も、小さな沢や地下水を通じて川に集まります。同じ川に水が集まる土地の範囲を「流域」と呼びます。自分のいる場所で雨が降っていなくても、上流で大雨が降ると川の水位が上がることがあります。",
     "sources": [
       {
         "name": "Wikipedia（出典候補）",
@@ -852,137 +852,142 @@
         "verification": "未確認"
       }
     ],
-    "comparisonImages": {
-      "15": "03_000061_15KB.jpg",
-      "30": "03_000061_30KB.jpg",
-      "60": "03_000061_60KB.jpg"
-    }
+    "imageName": "river.jpg"
   },
   {
     "id": "EARTH-NT-0000062",
     "genre": "地球・自然",
     "title": "分水界は流域を分ける境界",
     "teaser": "分水界は流域を分ける境界。その仕組みは？",
-    "detail": "尾根などを境に水が異なる河川へ流れる。",
+    "detail": "尾根などを境に水が異なる河川へ流れる。\n\n例えば山の尾根に降った雨は、右側と左側で別々の川に流れ込むことがあります。このように水の行き先が分かれる境界を分水界と呼びます。",
     "sources": [
       {
         "name": "Wikipedia（出典候補）",
         "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
         "verification": "未確認"
       }
-    ]
+    ],
+    "imageName": "river.jpg"
   },
   {
     "id": "EARTH-NT-0000063",
     "genre": "地球・自然",
     "title": "蛇行する川は流路を変える",
     "teaser": "蛇行する川は流路を変える。その仕組みは？",
-    "detail": "外側の侵食と内側の堆積などによって形が変化する。",
+    "detail": "外側の侵食と内側の堆積などによって形が変化する。\n\n蛇行とは川が曲がりくねって流れることです。曲がりの外側では岸が削られやすく、内側には砂がたまりやすいため、長い時間をかけて曲がり方が変わります。",
     "sources": [
       {
         "name": "Wikipedia（出典候補）",
         "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
         "verification": "未確認"
       }
-    ]
+    ],
+    "imageName": "river.jpg"
   },
   {
     "id": "EARTH-NT-0000064",
     "genre": "地球・自然",
     "title": "三日月湖は蛇行跡にできる",
     "teaser": "三日月湖は蛇行跡にできる。その仕組みは？",
-    "detail": "川の曲がった部分が本流から切り離されて残る。",
+    "detail": "川の曲がった部分が本流から切り離されて残る。\n\n川の曲がりが大きくなると、洪水などで近道となる流路ができる場合があります。取り残された曲がり部分が三日月のような湖になるのです。",
     "sources": [
       {
         "name": "Wikipedia（出典候補）",
         "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
         "verification": "未確認"
       }
-    ]
+    ],
+    "imageName": "river.jpg"
   },
   {
     "id": "EARTH-NT-0000065",
     "genre": "地球・自然",
     "title": "扇状地は山地の出口にできやすい",
     "teaser": "扇状地は山地の出口にできやすい。その仕組みは？",
-    "detail": "流れが広がり運ばれた砂礫が堆積する。",
+    "detail": "流れが広がり運ばれた砂礫が堆積する。\n\n山から平地に出た川は傾斜が緩くなり、運んでいた石や砂を落とします。堆積物が扇のように広がった地形が扇状地です。",
     "sources": [
       {
         "name": "Wikipedia（出典候補）",
         "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
         "verification": "未確認"
       }
-    ]
+    ],
+    "imageName": "river.jpg"
   },
   {
     "id": "EARTH-NT-0000066",
     "genre": "地球・自然",
     "title": "三角州は河口付近に形成される",
     "teaser": "三角州は河口付近に形成される。その仕組みは？",
-    "detail": "河川の運搬物が堆積し陸地が広がる。",
+    "detail": "河川の運搬物が堆積し陸地が広がる。\n\n川が海や湖に入ると流れが弱まり、運んできた砂や泥がたまります。こうして河口に新しい土地ができることがあります。",
     "sources": [
       {
         "name": "Wikipedia（出典候補）",
         "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
         "verification": "未確認"
       }
-    ]
+    ],
+    "imageName": "river.jpg"
   },
   {
     "id": "EARTH-NT-0000067",
     "genre": "地球・自然",
     "title": "滝は後退することがある",
     "teaser": "滝は後退することがある。その仕組みは？",
-    "detail": "滝の下部などが侵食され上流側へ移動する場合がある。",
+    "detail": "滝の下部などが侵食され上流側へ移動する場合がある。\n\n滝の下に落ちる水が岩を削ると、上の岩が崩れることがあります。これが繰り返されると滝の位置は少しずつ上流に移動します。",
     "sources": [
       {
         "name": "Wikipedia（出典候補）",
         "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
         "verification": "未確認"
       }
-    ]
+    ],
+    "imageName": "river.jpg"
   },
   {
     "id": "EARTH-NT-0000068",
     "genre": "地球・自然",
     "title": "河岸段丘は過去の川の高さを示す",
     "teaser": "河岸段丘は過去の川の高さを示す。その仕組みは？",
-    "detail": "河川が下方へ侵食することで以前の平坦面が残る。",
+    "detail": "河川が下方へ侵食することで以前の平坦面が残る。\n\n川が谷を深く削ると、かつて川沿いにあった平地が高い位置に取り残されます。階段のような地形は川の歴史を知る手掛かりになります。",
     "sources": [
       {
         "name": "Wikipedia（出典候補）",
         "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
         "verification": "未確認"
       }
-    ]
+    ],
+    "imageName": "river.jpg"
   },
   {
     "id": "EARTH-NT-0000069",
     "genre": "地球・自然",
     "title": "地下水も河川に流入する",
     "teaser": "地下水も河川に流入する。その仕組みは？",
-    "detail": "降水のない時期にも川の流れを支えることがある。",
+    "detail": "降水のない時期にも川の流れを支えることがある。\n\n雨が地面にしみ込むと地下水になります。その水がゆっくり川に流れ込むため、雨が降らない日でも川の水が流れ続けることがあります。",
     "sources": [
       {
         "name": "Wikipedia（出典候補）",
         "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
         "verification": "未確認"
       }
-    ]
+    ],
+    "imageName": "river.jpg"
   },
   {
     "id": "EARTH-NT-0000070",
     "genre": "地球・自然",
     "title": "川の水は土砂を運ぶ",
     "teaser": "川の水は土砂を運ぶ。その仕組みは？",
-    "detail": "流速などに応じて粒子が浮遊したり河床を移動したりする。",
+    "detail": "流速などに応じて粒子が浮遊したり河床を移動したりする。\n\n流れが速いと大きな粒も動かせますが、流れが弱まると砂や石がたまりやすくなります。川が地形を変える理由の一つです。",
     "sources": [
       {
         "name": "Wikipedia（出典候補）",
         "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B7%9D",
         "verification": "未確認"
       }
-    ]
+    ],
+    "imageName": "river.jpg"
   },
   {
     "id": "EARTH-NT-0000071",
