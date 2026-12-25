@@ -31,7 +31,7 @@ struct RootView: View {
                 mode("雑学図鑑", "ENCYCLOPEDIA", "ジャンル別に雑学を探す", "book")
                 mode("AI雑学", "AI TRIVIA", "AIで知識をさらに深める", "sparkles")
                 mode("設定", "SETTINGS", "アプリの各種設定", "gearshape")
-                Text("収録雑学数：100件  ·  Ver0.2").font(.caption).foregroundStyle(.white.opacity(0.5))
+                Text("収録雑学数：\((try? TriviaStore.load().count) ?? 0)件  ·  Ver0.3").font(.caption).foregroundStyle(.white.opacity(0.5))
             }.padding(24)
         }.foregroundStyle(gold)
         .background(Color(red: 0.03, green: 0.09, blue: 0.18).ignoresSafeArea())
@@ -76,12 +76,12 @@ struct TitleScreen: View {
                     }.foregroundStyle(gold).position(x: geo.size.width/2, y: geo.size.height*0.36)
                 }
                 TimelineView(.animation(minimumInterval: 1.0/30.0, paused: reduceMotion)) { context in
-                    let phase = context.date.timeIntervalSinceReferenceDate * 2 * Double.pi
+                    let phase = context.date.timeIntervalSinceReferenceDate * Double.pi
                     Text("START").font(.system(size: 28, weight: .semibold, design: .serif)).tracking(8)
                         .foregroundStyle(gold)
                         .opacity(reduceMotion ? 1 : 0.25 + 0.75 * (1 + cos(phase))/2)
                 }.position(x: geo.size.width/2, y: geo.size.height*0.80)
-                Text("Ver0.2").font(.caption).foregroundStyle(gold.opacity(0.7))
+                Text("Ver0.3").font(.caption).foregroundStyle(gold.opacity(0.7))
                     .position(x: geo.size.width/2, y: geo.size.height*0.94)
             }.frame(maxWidth: .infinity, maxHeight: .infinity).contentShape(Rectangle())
             .onTapGesture(perform: onStart)
