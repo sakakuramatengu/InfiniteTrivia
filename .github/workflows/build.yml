@@ -19,7 +19,7 @@ jobs:
           printf '%s' '{"info":{"author":"xcode","version":1}}' > Sources/Assets.xcassets/Contents.json
           rm Sources/TriviaImages/InfiniteTrivia_Ver0.3_assets.zip Sources/Trivia.json
           swift Scripts/CompressImages.swift
-          rm Sources/TriviaImages/*KB.jpg
+          rm Sources/TriviaImages/*KB.jpg Sources/TriviaImages/saturn.jpg
           for archive in Sources/TriviaImages/'[Images]'*.zip; do
             [ -f "$archive" ] || continue
             unzip -o "$archive" -d Sources/TriviaImages
@@ -62,11 +62,17 @@ jobs:
           records = [x for p in (root/'TriviaData').glob('*.json') for x in json.loads(p.read_text())]
           assert len(records) == len({x['id'] for x in records}) == 200
           images = {x['imageName'] for x in records if x.get('imageName')}
-          assert images == {'saturn.jpg','river.jpg'}
+          expected = {f'02_{i:06d}.jpg' for i in range(1, 101)}
+          assert images == expected | {'river.jpg'}
+          assert {p.name for p in (root/'TriviaImages').glob('*.jpg')} == images
+          for x in records:
+              if x['id'].startswith('SPACE-'):
+                  assert x['imageName'] == f"02_{int(x['id'].split('-')[-1]):06d}.jpg"
           for name in images:
               p = root/'TriviaImages'/name
               assert p.read_bytes() == (pathlib.Path('Sources/TriviaImages')/name).read_bytes()
-              assert 0 < p.stat().st_size <= (10000 if name == 'saturn.jpg' else 15000)
+              assert 0 < p.stat().st_size <= (15000 if name == 'river.jpg' else 5000)
+              assert p.read_bytes().startswith(b'\xff\xd8') and p.read_bytes().endswith(b'\xff\xd9')
           PY
           cmp Sources/TitleBackground.png Payload/InfiniteTrivia.app/TitleBackground.png
           /usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' Payload/InfiniteTrivia.app/Info.plist
