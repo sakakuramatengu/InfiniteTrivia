@@ -45,7 +45,7 @@ jobs:
           records = [x for p in (root/'TriviaData').glob('*.json') for x in json.loads(p.read_text())]
           assert len(records) == len({x['id'] for x in records}) == 200
           images = [name for x in records for name in x.get('comparisonImages', {}).values()]
-          assert len(images) == len(set(images)) == 4
+          assert len(images) == len(set(images)) == 6
           for name in images:
               p = root/'TriviaImages'/name
               assert p.read_bytes() == (pathlib.Path('Sources/TriviaImages')/name).read_bytes()
