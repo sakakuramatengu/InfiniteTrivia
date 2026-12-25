@@ -15,9 +15,10 @@ struct Trivia: Codable, Identifiable {
     let sources: [Source]
 }
 @main struct InfiniteTriviaApp: App {
-    var body: some Scene { WindowGroup { TriviaView() } }
+    var body: some Scene { WindowGroup { RootView() } }
 }
 struct TriviaView: View {
+    var onBack: () -> Void = {}
     @AppStorage("readIDs") private var readIDs = ""
     @AppStorage("currentID") private var currentID = ""
     @State private var items: [Trivia] = []
@@ -62,7 +63,7 @@ struct TriviaView: View {
                     Text("試験データ・出典未確認の項目を含みます").font(.caption2).foregroundStyle(.secondary)
                 }
             }.padding().navigationTitle("無限雑学")
-                .toolbar { ToolbarItem(placement: .navigationBarTrailing) { Menu { Button("既読をリセット", role: .destructive) { reset = true } } label: { Image(systemName: "gearshape") } } }
+                .toolbar { ToolbarItem(placement: .navigationBarLeading) { Button(action: onBack) { Label("メニュー", systemImage: "chevron.left") } }; ToolbarItem(placement: .navigationBarTrailing) { Menu { Button("既読をリセット", role: .destructive) { reset = true } } label: { Image(systemName: "gearshape") } } }
                 .alert("URLをコピーしました", isPresented: $copied) { Button("OK", role: .cancel) {} }
                 .confirmationDialog("既読をリセットしますか？", isPresented: $reset) { Button("リセット", role: .destructive) { readIDs = ""; if !items.isEmpty { select(0) } } }
                 .task { load() }
