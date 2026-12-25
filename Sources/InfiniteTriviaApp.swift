@@ -13,6 +13,7 @@ struct Trivia: Codable, Identifiable {
     let teaser: String
     let detail: String
     let sources: [Source]
+    let comparisonImages: [String: String]?
 }
 @main struct InfiniteTriviaApp: App {
     var body: some Scene { WindowGroup { RootView() } }
@@ -40,6 +41,7 @@ struct TriviaView: View {
                     ScrollView {
                         VStack(alignment: .leading, spacing: 20) {
                             Text(item.title).font(.title2.bold())
+                            if let images = item.comparisonImages { ComparisonImageView(images: images).id(item.id) }
                             Divider()
                             Text(item.detail).font(.body)
                             Divider()
@@ -72,8 +74,7 @@ struct TriviaView: View {
     private func load() {
         guard items.isEmpty else { return }
         do {
-            guard let url = Bundle.main.url(forResource: "Trivia", withExtension: "json") else { error = "データが見つかりません"; return }
-            items = try JSONDecoder().decode([Trivia].self, from: Data(contentsOf: url))
+            items = try TriviaStore.load()
             if !items.isEmpty { select(items.firstIndex(where: { $0.id == currentID }) ?? 0) }
         } catch { self.error = "データ読み込みエラー: \(error.localizedDescription)" }
     }
@@ -90,5 +91,50 @@ struct TriviaView: View {
     private func randomNext() {
         let candidates = items.indices.filter { !seen.contains(items[$0].id) }
         if let i = candidates.randomElement() ?? items.indices.filter({ $0 != index }).randomElement() { select(i) }
+    }
+}
+
+enum TriviaStore {
+    static func load() throws -> [Trivia] {
+        let urls = (Bundle.main.urls(forResourcesWithExtension: "json", subdirectory: "TriviaData") ?? []) + (Bundle.main.urls(forResourcesWithExtension: "json", subdirectory: nil) ?? [])
+        let selected = urls.filter { $0.lastPathComponent.range(of: #"^[0-9]{2}_[A-Za-z]+_[0-9]{3}\.json$"#, options: .regularExpression) != nil }
+        let files = selected.isEmpty ? urls.filter { $0.lastPathComponent == "Trivia.json" } : selected
+        var seen = Set<String>()
+        return try files.sorted { $0.lastPathComponent < $1.lastPathComponent }.flatMap {
+            try JSONDecoder().decode([Trivia].self, from: Data(contentsOf: $0))
+        }.filter { seen.insert($0.id).inserted }
+    }
+}
+struct ComparisonImageView: View {
+    let images: [String: String]
+    @State private var quality = "30"
+    @State private var expanded = false
+    private var image: UIImage? {
+        guard let name = images[quality] else { return nil }
+        let url = Bundle.main.resourceURL?.appendingPathComponent("TriviaImages").appendingPathComponent(name)
+        if let url = url, let image = UIImage(contentsOfFile: url.path) { return image }
+        return nil
+    }
+    var body: some View {
+        VStack {
+            if let image = image {
+                Button { expanded = true } label: {
+                    Image(uiImage: image).resizable().scaledToFit().frame(maxHeight: 240)
+                }.buttonStyle(.plain)
+            } else { Text("画像未収録").foregroundStyle(.secondary) }
+            Picker("画像容量", selection: $quality) {
+                Text("30KB").tag("30")
+                Text("60KB").tag("60")
+            }.pickerStyle(.segmented)
+        }.sheet(isPresented: $expanded) {
+            VStack {
+                Button("閉じる") { expanded = false }.padding()
+                if let image = image { Image(uiImage: image).resizable().scaledToFit() }
+                Picker("画像容量", selection: $quality) {
+                    Text("30KB").tag("30")
+                    Text("60KB").tag("60")
+                }.pickerStyle(.segmented).padding()
+            }
+        }
     }
 }
