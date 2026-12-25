@@ -123,6 +123,7 @@ struct ComparisonImageView: View {
                 }.buttonStyle(.plain)
             } else { Text("画像未収録").foregroundStyle(.secondary) }
             Picker("画像容量", selection: $quality) {
+                Text("15KB").tag("15")
                 Text("30KB").tag("30")
                 Text("60KB").tag("60")
             }.pickerStyle(.segmented)
@@ -131,7 +132,8 @@ struct ComparisonImageView: View {
                 Button("閉じる") { expanded = false }.padding()
                 if let image = image { Image(uiImage: image).resizable().scaledToFit() }
                 Picker("画像容量", selection: $quality) {
-                    Text("30KB").tag("30")
+                    Text("15KB").tag("15")
+                Text("30KB").tag("30")
                     Text("60KB").tag("60")
                 }.pickerStyle(.segmented).padding()
             }
