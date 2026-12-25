@@ -27,7 +27,7 @@ jobs:
       - name: Generate Xcode project
         run: xcodegen generate
       - name: Build unsigned app
-        run: xcodebuild -project InfiniteTrivia.xcodeproj -scheme InfiniteTrivia -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO build
+        run: xcodebuild -project InfiniteTrivia.xcodeproj -scheme InfiniteTrivia -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO COMPRESS_PNG_FILES=NO COPY_PNG_STRIP_TEXT=NO build
       - name: Package IPA
         id: package
         run: |
@@ -41,6 +41,7 @@ jobs:
           [[ "$version" =~ ^[0-9]+(\.[0-9]+)+$ ]] || exit 1
           name="InfiniteTrivia_v${version}"
           zip -qry "${name}.ipa" Payload
+          unzip -p "${name}.ipa" Payload/InfiniteTrivia.app/TitleBackground.png | cmp Sources/TitleBackground.png -
           echo "name=${name}" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
         with:
