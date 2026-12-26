@@ -21,7 +21,9 @@ jobs:
           mkdir -p "$RUNNER_TEMP/manga-assets"
           unzip -q Sources/TriviaImages/Space_Manga_Assets_001.zip -d "$RUNNER_TEMP/manga-assets"
           unzip -q Sources/TriviaImages/Space_Manga_Assets_002.zip -d "$RUNNER_TEMP/manga-assets"
-          rm Sources/TriviaImages/Space_Manga_Assets_001.zip Sources/TriviaImages/Space_Manga_Assets_002.zip
+          unzip -q Sources/TriviaImages/Space_Manga_Assets_003.zip -d "$RUNNER_TEMP/manga-assets"
+          unzip -q Sources/TriviaImages/Space_Manga_Assets_004.zip -d "$RUNNER_TEMP/manga-assets"
+          rm Sources/TriviaImages/Space_Manga_Assets_00{1,2,3,4}.zip
           swift Scripts/CompressImages.swift
           rm Sources/TriviaImages/*KB.jpg Sources/TriviaImages/saturn.jpg
           for archive in Sources/TriviaImages/'[Images]'*.zip; do
@@ -68,9 +70,9 @@ jobs:
           root = pathlib.Path('Payload/InfiniteTrivia.app')
           records = [x for p in (root/'TriviaData').glob('*.json') for x in json.loads(p.read_text())]
           scenes = json.loads((root/'TriviaScenes.json').read_text())
-          assert len(scenes) == 52
+          assert len(scenes) == 100
           assert set(scenes) <= {x['id'] for x in records}
-          assert len(list((root/'MangaAssets').glob('*.png'))) == 46
+          assert len(list((root/'MangaAssets').glob('*.png'))) == 76
           for scene in scenes.values():
               for asset in scene['assets']:
                   assert (root/'MangaAssets'/(asset['name']+'.png')).is_file(), asset
