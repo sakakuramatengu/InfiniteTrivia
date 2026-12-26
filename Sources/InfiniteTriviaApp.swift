@@ -30,6 +30,8 @@ struct TriviaView: View {
     @State private var error = ""
     @State private var copied = false
     @State private var reset = false
+    @State private var jump = false
+    @State private var jumpNumber = ""
     private var seen: Set<String> { Set(readIDs.split(separator: ",").map(String.init)) }
     var body: some View {
         NavigationStack {
@@ -40,7 +42,14 @@ struct TriviaView: View {
                     let item = items[index]
                     HStack { Text(item.genre); Spacer(); Text("既読 \(items.filter { seen.contains($0.id) }.count) / \(items.count)") }
                         .font(.subheadline).foregroundStyle(.secondary)
-                    ProgressView(value: Double(items.filter { seen.contains($0.id) }.count), total: Double(items.count))
+                    HStack {
+                        Text(MangaSceneStore.scenes[item.id]?.isAvailable == true ? "素材合成" : (item.imageName == nil ? "画像なし" : "JPEG")).font(.caption).foregroundStyle(.secondary)
+                        Spacer()
+                        Button { jumpNumber = String(index + 1); jump = true } label: {
+                            Label("現在位置 \(index + 1) / \(items.count)", systemImage: "arrow.right.circle").font(.subheadline.bold())
+                        }
+                    }
+                    ProgressView(value: Double(index + 1), total: Double(items.count))
                     CurlCard(index: index, count: items.count, ids: items.map(\.id), onSelect: { select($0) }) { page in
                         let item = items[page]
                     ScrollView {
@@ -75,6 +84,12 @@ struct TriviaView: View {
                 .toolbar { ToolbarItem(placement: .navigationBarLeading) { Button(action: onBack) { Label("メニュー", systemImage: "chevron.left") } }; ToolbarItem(placement: .navigationBarTrailing) { Menu { Picker("ジャンル", selection: $genre) { Text("全ジャンル").tag("全ジャンル"); ForEach(Array(Set(allItems.map(\.genre))).sorted(), id: \.self) { g in Text("\(g)（\(allItems.filter { $0.genre == g }.count)件）").tag(g) } }; Button("既読をリセット", role: .destructive) { reset = true } } label: { Image(systemName: "gearshape") } } }
                 .alert("URLをコピーしました", isPresented: $copied) { Button("OK", role: .cancel) {} }
                 .confirmationDialog("既読をリセットしますか？", isPresented: $reset) { Button("リセット", role: .destructive) { readIDs = ""; if !items.isEmpty { select(0) } } }
+                .alert("番号指定移動", isPresented: $jump) {
+                    TextField("番号", text: $jumpNumber).keyboardType(.numberPad)
+                    Button("移動") { if let n = Int(jumpNumber), n >= 1, n <= items.count { select(n - 1) } }
+                        .disabled(!(Int(jumpNumber).map { $0 >= 1 && $0 <= items.count } ?? false))
+                    Button("キャンセル", role: .cancel) {}
+                } message: { Text("1〜\(items.count)の番号を入力してください") }
                 .task { load() }.onChange(of: genre) { _ in applyGenre() }
         }
     }
