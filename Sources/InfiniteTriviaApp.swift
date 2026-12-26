@@ -23,6 +23,9 @@ struct TriviaView: View {
     var onBack: () -> Void = {}
     @AppStorage("readIDs") private var readIDs = ""
     @AppStorage("currentID") private var currentID = ""
+    @AppStorage("genrePositions") private var genrePositions = "{}"
+    @State private var activeGenre = ""
+    @State private var sourceInfo = false
     @AppStorage("selectedGenre") private var genre = "全ジャンル"
     @State private var allItems: [Trivia] = []
     @State private var items: [Trivia] = []
@@ -35,7 +38,7 @@ struct TriviaView: View {
     private var seen: Set<String> { Set(readIDs.split(separator: ",").map(String.init)) }
     var body: some View {
         NavigationStack {
-            VStack(spacing: 12) {
+            VStack(spacing: 6) {
                 if items.isEmpty {
                     Text(error.isEmpty ? "読み込み中" : error)
                 } else {
@@ -53,22 +56,19 @@ struct TriviaView: View {
                     CurlCard(index: index, count: items.count, ids: items.map(\.id), onSelect: { select($0) }) { page in
                         let item = items[page]
                     ScrollView {
-                        VStack(alignment: .leading, spacing: 20) {
+                        VStack(alignment: .leading, spacing: 8) {
                             if let scene = MangaSceneStore.scenes[item.id], scene.isAvailable { MangaSceneView(scene: scene) }
                             else if let name = item.imageName { SharedImageView(name: name) }
-                            Text(item.title).font(.title2.bold())
-                            Divider()
+                            Text(item.title).font(.title3.bold())
                             Text(item.detail).font(.body)
-                            Divider()
-                            Text("出典").font(.headline)
                             ForEach(item.sources, id: \.self) { source in
-                                VStack(alignment: .leading, spacing: 8) {
-                                    if let url = URL(string: source.url) { Link(source.name, destination: url) }
-                                    Text(source.verification).font(.caption).foregroundStyle(.secondary)
-                                    Button("URLをコピー") { UIPasteboard.general.string = source.url; copied = true }.font(.caption)
-                                }
+                                HStack(spacing: 6) {
+                                    Text("出典：").foregroundStyle(.secondary)
+                                    if let url = URL(string: source.url) { Link(source.name.replacingOccurrences(of: "（出典候補）", with: ""), destination: url) }
+                                    Button { UIPasteboard.general.string = source.url; copied = true } label: { Image(systemName: "doc.on.doc") }.accessibilityLabel("URLをコピー")
+                                }.font(.caption)
                             }
-                        }.frame(maxWidth: .infinity, alignment: .leading).padding(20)
+                        }.frame(maxWidth: .infinity, alignment: .leading).padding(10)
                     }.background(Color(uiColor: .secondarySystemBackground), in: RoundedRectangle(cornerRadius: 20))
                     }
                     HStack {
@@ -78,10 +78,10 @@ struct TriviaView: View {
                         Spacer()
                         Button { next() } label: { Label("次へ", systemImage: "chevron.right") }
                     }.buttonStyle(.bordered)
-                    Text("試験データ・出典未確認の項目を含みます").font(.caption2).foregroundStyle(.secondary)
                 }
-            }.padding().navigationTitle("無限雑学")
-                .toolbar { ToolbarItem(placement: .navigationBarLeading) { Button(action: onBack) { Label("メニュー", systemImage: "chevron.left") } }; ToolbarItem(placement: .navigationBarTrailing) { Menu { Picker("ジャンル", selection: $genre) { Text("全ジャンル").tag("全ジャンル"); ForEach(Array(Set(allItems.map(\.genre))).sorted(), id: \.self) { g in Text("\(g)（\(allItems.filter { $0.genre == g }.count)件）").tag(g) } }; Button("既読をリセット", role: .destructive) { reset = true } } label: { Image(systemName: "gearshape") } } }
+            }.padding(.horizontal, 10).padding(.vertical, 4).navigationTitle("").navigationBarTitleDisplayMode(.inline)
+                .toolbar { ToolbarItem(placement: .navigationBarLeading) { Button(action: onBack) { Label("メニュー", systemImage: "chevron.left") } }; ToolbarItem(placement: .navigationBarTrailing) { Menu { Picker("ジャンル", selection: $genre) { Text("全ジャンル").tag("全ジャンル"); ForEach(Array(Set(allItems.map(\.genre))).sorted(), id: \.self) { g in Text("\(g)（\(allItems.filter { $0.genre == g }.count)件）").tag(g) } }; Button("出典について") { sourceInfo = true }; Button("既読をリセット", role: .destructive) { reset = true } } label: { Image(systemName: "gearshape") } } }
+                .alert("出典について", isPresented: $sourceInfo) { Button("OK", role: .cancel) {} } message: { Text("試験データには出典との個別照合が未完了の項目があります。") }
                 .alert("URLをコピーしました", isPresented: $copied) { Button("OK", role: .cancel) {} }
                 .confirmationDialog("既読をリセットしますか？", isPresented: $reset) { Button("リセット", role: .destructive) { readIDs = ""; if !items.isEmpty { select(0) } } }
                 .alert("番号指定移動", isPresented: $jump) {
@@ -101,7 +101,9 @@ struct TriviaView: View {
         } catch { self.error = "データ読み込みエラー: \(error.localizedDescription)" }
     }
     private func applyGenre() {
-        let previous = currentID
+        let saved = (try? JSONDecoder().decode([String: String].self, from: Data(genrePositions.utf8))) ?? [:]
+        let previous = saved[genre] ?? (activeGenre.isEmpty ? currentID : "")
+        activeGenre = genre
         items = genre == "全ジャンル" ? allItems : allItems.filter { $0.genre == genre }
         index = 0
         if !items.isEmpty { select(items.firstIndex(where: { $0.id == previous }) ?? 0) }
@@ -109,6 +111,9 @@ struct TriviaView: View {
     private func select(_ i: Int) {
         guard items.indices.contains(i) else { return }
         index = i; currentID = items[i].id
+        var saved = (try? JSONDecoder().decode([String: String].self, from: Data(genrePositions.utf8))) ?? [:]
+        saved[activeGenre.isEmpty ? genre : activeGenre] = currentID
+        if let data = try? JSONEncoder().encode(saved), let json = String(data: data, encoding: .utf8) { genrePositions = json }
         var updated = seen; updated.insert(currentID); readIDs = updated.sorted().joined(separator: ",")
     }
     private func next() {

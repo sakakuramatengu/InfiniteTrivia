@@ -10,8 +10,8 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.local.infinitetrivia
-        MARKETING_VERSION: '0.5.1'
-        CURRENT_PROJECT_VERSION: '7'
+        MARKETING_VERSION: '0.5.2'
+        CURRENT_PROJECT_VERSION: '8'
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: InfiniteTrivia
         INFOPLIST_KEY_CFBundleName: InfiniteTrivia
