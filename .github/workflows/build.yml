@@ -9,6 +9,11 @@ jobs:
     runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
+      - name: Apply Ver0.7 integration
+        run: |
+          unzip -q InfiniteTrivia_Ver0.7_integration.zip -d "$RUNNER_TEMP/ver07"
+          git show e8f15d4836247d699eefe6caaab8cc5c4b43c1fd > .github/workflows/build.yml
+          python3 "$RUNNER_TEMP/ver07/ver07_integration/apply.py" "$GITHUB_WORKSPACE"
       - run: test -s 'Sources/TriviaData/[Text]02_Space_001.json' && test -s 'Sources/TriviaData/[Text]03_EarthNature_001.json' && test -s Sources/TitleBackground.png
       - name: Prepare image assets
         run: |
@@ -25,6 +30,10 @@ jobs:
           unzip -q Sources/TriviaImages/Space_Manga_Assets_004.zip -d "$RUNNER_TEMP/manga-assets"
           rm Sources/TriviaImages/Space_Manga_Assets_00{1,2,3,4}.zip
           for archive in Sources/TriviaImages/EarthNature_Manga_Assets_00{1,2,3}.zip; do
+            unzip -q "$archive" -d "$RUNNER_TEMP/manga-assets"
+            rm "$archive"
+          done
+          for archive in Sources/TriviaImages/Science_Manga_Assets_00{1,2,3,4,5}.zip Sources/TriviaImages/Math_Manga_Assets_00{1,2}.zip; do
             unzip -q "$archive" -d "$RUNNER_TEMP/manga-assets"
             rm "$archive"
           done
@@ -61,24 +70,28 @@ jobs:
           cp Sources/TriviaScenes.json Payload/InfiniteTrivia.app/TriviaScenes.json
           rm -f Payload/InfiniteTrivia.app/Trivia.json
           rm -f 'Payload/InfiniteTrivia.app/[Text]02_Space_001.json' 'Payload/InfiniteTrivia.app/[Text]03_EarthNature_001.json'
+          rm -f 'Payload/InfiniteTrivia.app/[Text]01_Science_001.json' 'Payload/InfiniteTrivia.app/[Text]30_Math_001.json'
           rm -f Payload/InfiniteTrivia.app/*.jpg
           python3 - <<'PY'
           import json, pathlib
           root = pathlib.Path('Payload/InfiniteTrivia.app')
           records = [x for p in (root/'TriviaData').glob('*.json') for x in json.loads(p.read_text())]
           scenes = json.loads((root/'TriviaScenes.json').read_text())
-          assert len(scenes) == 200
+          assert len(scenes) == 400
           assert set(scenes) == {x['id'] for x in records}
-          assert len(list((root/'MangaAssets').glob('*.png'))) == 146
+          assert len(list((root/'MangaAssets').glob('*.png'))) == 237
           for scene in scenes.values():
               for asset in scene['assets']:
                   assert (root/'MangaAssets'/(asset['name']+'.png')).is_file(), asset
-          assert len(records) == len({x['id'] for x in records}) == 200
+          assert len(records) == len({x['id'] for x in records}) == 400
           assert not any(x.get('imageName') for x in records)
           assert not list(root.rglob('*.jpg'))
           kinds = {'orbit','rotation','axis','rays','shadow','magnetic','wave','spectrum','compare','gravity','heat','water'}
+          import re
+          kinds |= set(re.findall(r'"([a-z_]+)"', '\n'.join(l for l in pathlib.Path('Sources/MathDiagramRenderer.swift').read_text().splitlines() if 'case ' in l)))
+          assert len(kinds) == 43
           for scene in scenes.values():
-              assert scene['assets']
+              assert scene['assets'] or scene.get('diagrams')
               for d in scene.get('diagrams', []):
                   assert d['kind'] in kinds and d['w'] > 0 and d['h'] > 0
           PY
