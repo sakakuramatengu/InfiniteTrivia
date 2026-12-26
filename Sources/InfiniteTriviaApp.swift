@@ -45,7 +45,8 @@ struct TriviaView: View {
                         let item = items[page]
                     ScrollView {
                         VStack(alignment: .leading, spacing: 20) {
-                            if let name = item.imageName { SharedImageView(name: name) }
+                            if let scene = MangaSceneStore.scenes[item.id], scene.isAvailable { MangaSceneView(scene: scene) }
+                            else if let name = item.imageName { SharedImageView(name: name) }
                             Text(item.title).font(.title2.bold())
                             Divider()
                             Text(item.detail).font(.body)
