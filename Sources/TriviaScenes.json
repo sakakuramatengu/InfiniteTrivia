@@ -208,7 +208,16 @@
         "arrow": false
       }
     ],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "rays",
+        "x": 270,
+        "y": 190,
+        "w": 180,
+        "h": 100
+      }
+    ]
   },
   "SPACE-0000027": {
     "assets": [
@@ -296,7 +305,16 @@
         "arrow": false
       }
     ],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "shadow",
+        "x": 480,
+        "y": 175,
+        "w": 230,
+        "h": 150
+      }
+    ]
   },
   "SPACE-0000043": {
     "assets": [
@@ -629,7 +647,16 @@
       }
     ],
     "lines": [],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "magnetic",
+        "x": 260,
+        "y": 80,
+        "w": 380,
+        "h": 340
+      }
+    ]
   },
   "SPACE-0000045": {
     "assets": [
@@ -945,7 +972,16 @@
       }
     ],
     "lines": [],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "gravity",
+        "x": 180,
+        "y": 80,
+        "w": 540,
+        "h": 340
+      }
+    ]
   },
   "SPACE-0000071": {
     "assets": [
@@ -1161,7 +1197,16 @@
       }
     ],
     "lines": [],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "orbit",
+        "x": 150,
+        "y": 65,
+        "w": 600,
+        "h": 340
+      }
+    ]
   },
   "SPACE-0000010": {
     "assets": [
@@ -1215,7 +1260,16 @@
       }
     ],
     "lines": [],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "heat",
+        "x": 650,
+        "y": 120,
+        "w": 160,
+        "h": 240
+      }
+    ]
   },
   "SPACE-0000013": {
     "assets": [
@@ -1269,7 +1323,16 @@
       }
     ],
     "lines": [],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "rotation",
+        "x": 285,
+        "y": 95,
+        "w": 330,
+        "h": 300
+      }
+    ]
   },
   "SPACE-0000015": {
     "assets": [
@@ -1350,7 +1413,16 @@
       }
     ],
     "lines": [],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "magnetic",
+        "x": 260,
+        "y": 80,
+        "w": 380,
+        "h": 340
+      }
+    ]
   },
   "SPACE-0000020": {
     "assets": [
@@ -1566,7 +1638,17 @@
       }
     ],
     "lines": [],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "axis",
+        "x": 270,
+        "y": 75,
+        "w": 360,
+        "h": 350,
+        "angle": 98
+      }
+    ]
   },
   "SPACE-0000049": {
     "assets": [
@@ -2005,7 +2087,17 @@
       }
     ],
     "lines": [],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "axis",
+        "x": 505,
+        "y": 95,
+        "w": 330,
+        "h": 300,
+        "angle": 23.4
+      }
+    ]
   },
   "SPACE-0000019": {
     "assets": [
@@ -2066,7 +2158,16 @@
       }
     ],
     "lines": [],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "compare",
+        "x": 350,
+        "y": 250,
+        "w": 200,
+        "h": 70
+      }
+    ]
   },
   "SPACE-0000025": {
     "assets": [
@@ -2349,7 +2450,16 @@
       }
     ],
     "lines": [],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "compare",
+        "x": 150,
+        "y": 380,
+        "w": 600,
+        "h": 55
+      }
+    ]
   },
   "SPACE-0000061": {
     "assets": [
@@ -2430,7 +2540,16 @@
       }
     ],
     "lines": [],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "spectrum",
+        "x": 200,
+        "y": 365,
+        "w": 500,
+        "h": 65
+      }
+    ]
   },
   "SPACE-0000064": {
     "assets": [
@@ -2511,7 +2630,16 @@
       }
     ],
     "lines": [],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "wave",
+        "x": 580,
+        "y": 190,
+        "w": 250,
+        "h": 120
+      }
+    ]
   },
   "SPACE-0000068": {
     "assets": [
@@ -2619,7 +2747,16 @@
       }
     ],
     "lines": [],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "wave",
+        "x": 120,
+        "y": 320,
+        "w": 660,
+        "h": 100
+      }
+    ]
   },
   "SPACE-0000075": {
     "assets": [
@@ -2754,7 +2891,16 @@
       }
     ],
     "lines": [],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "spectrum",
+        "x": 200,
+        "y": 365,
+        "w": 500,
+        "h": 65
+      }
+    ]
   },
   "SPACE-0000081": {
     "assets": [
@@ -3106,7 +3252,16 @@
       }
     ],
     "lines": [],
-    "dots": []
+    "dots": [],
+    "diagrams": [
+      {
+        "kind": "orbit",
+        "x": 130,
+        "y": 70,
+        "w": 640,
+        "h": 340
+      }
+    ]
   },
   "SPACE-0000099": {
     "assets": [
@@ -3143,6 +3298,15 @@
         "x": 755,
         "y": 175,
         "r": 12
+      }
+    ],
+    "diagrams": [
+      {
+        "kind": "water",
+        "x": 650,
+        "y": 130,
+        "w": 180,
+        "h": 230
       }
     ]
   },

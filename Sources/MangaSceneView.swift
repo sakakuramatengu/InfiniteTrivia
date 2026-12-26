@@ -6,6 +6,8 @@ struct MangaScene: Decodable {
     struct Label: Decodable { let text: String; let x,y,size: Double }
     struct Line: Decodable { let x1,y1,x2,y2: Double; let arrow: Bool }
     struct Dot: Decodable { let x,y,r: Double }
+    struct Diagram: Decodable { let kind: String; let x,y,w,h: Double; let angle: Double? }
+    let diagrams: [Diagram]?
     let assets: [Asset]
     let labels: [Label]
     let lines: [Line]
@@ -68,6 +70,13 @@ struct MangaSceneView: View {
                 context.fill(shape,with:.color(.gray))
                 context.stroke(shape,with:.color(.white),lineWidth:s)
             }
+            for d in scene.diagrams ?? [] {
+                var c = context
+                let origin = point(d.x,d.y)
+                c.translateBy(x: origin.x, y: origin.y)
+                c.scaleBy(x: CGFloat(d.w)*s/100, y: CGFloat(d.h)*s/100)
+                DiagramRenderer.draw(d.kind, angle: d.angle ?? 0, in: c)
+            }
             for label in scene.labels {
                 context.draw(Text(label.text).font(.system(size:CGFloat(label.size)*s,weight:.bold)).foregroundColor(.white), at:point(label.x,label.y))
             }
@@ -80,5 +89,76 @@ struct MangaSceneView: View {
             .sheet(isPresented:$expanded) {
                 VStack { Button("閉じる") { expanded = false }.padding(); artwork }
             }
+    }
+}
+
+private enum DiagramRenderer {
+    static func draw(_ kind: String, angle: Double, in c: GraphicsContext) {
+        let ink = Color.white.opacity(0.85)
+        func stroke(_ p: Path, dashed: Bool = false) {
+            c.stroke(p, with: .color(ink), style: StrokeStyle(lineWidth: 1.2, lineCap: .round, dash: dashed ? [3, 3] : []))
+        }
+        func line(_ a: CGPoint, _ b: CGPoint, arrow: Bool = false) {
+            var p = Path(); p.move(to: a); p.addLine(to: b)
+            if arrow {
+                let t = atan2(b.y-a.y,b.x-a.x)
+                for offset in [-0.5,0.5] {
+                    p.move(to: b)
+                    p.addLine(to: CGPoint(x:b.x-5*cos(t+offset),y:b.y-5*sin(t+offset)))
+                }
+            }
+            stroke(p)
+        }
+        func curve(_ a: CGPoint, _ b: CGPoint, _ u: CGPoint, _ v: CGPoint) {
+            var p = Path(); p.move(to:a); p.addCurve(to:b,control1:u,control2:v); stroke(p)
+        }
+        switch kind {
+        case "orbit":
+            stroke(Path(ellipseIn:CGRect(x:3,y:22,width:94,height:56)), dashed:true)
+            line(CGPoint(x:55,y:22),CGPoint(x:70,y:25),arrow:true)
+        case "rotation":
+            var p = Path(); p.addArc(center:CGPoint(x:50,y:50),radius:40,startAngle:.degrees(20),endAngle:.degrees(320),clockwise:false); stroke(p)
+            line(CGPoint(x:76,y:17),CGPoint(x:81,y:24),arrow:true)
+        case "axis":
+            let a = angle * Double.pi / 180
+            let dx = 45*sin(a), dy = 45*cos(a)
+            var p = Path(); p.move(to:CGPoint(x:50,y:3)); p.addLine(to:CGPoint(x:50,y:97)); stroke(p,dashed:true)
+            line(CGPoint(x:50-dx,y:50+dy),CGPoint(x:50+dx,y:50-dy),arrow:true)
+        case "rays":
+            for y in [20.0,50.0,80.0] { line(CGPoint(x:2,y:y),CGPoint(x:98,y:y),arrow:true) }
+        case "shadow":
+            var p = Path(); p.move(to:CGPoint(x:0,y:10)); p.addLine(to:CGPoint(x:100,y:50)); p.addLine(to:CGPoint(x:0,y:90)); p.closeSubpath()
+            c.fill(p,with:.color(.black.opacity(0.7))); stroke(p,dashed:true)
+        case "magnetic":
+            for r in [18.0,30.0,45.0] {
+                curve(CGPoint(x:50,y:5),CGPoint(x:50,y:95),CGPoint(x:50-r*1.5,y:5),CGPoint(x:50-r*1.5,y:95))
+                curve(CGPoint(x:50,y:5),CGPoint(x:50,y:95),CGPoint(x:50+r*1.5,y:5),CGPoint(x:50+r*1.5,y:95))
+            }
+        case "wave":
+            var p = Path()
+            for i in 0...100 { let x = Double(i); let y = 50+25*sin(x*Double.pi/20); if i == 0 { p.move(to:CGPoint(x:x,y:y)) } else { p.addLine(to:CGPoint(x:x,y:y)) } }; stroke(p)
+        case "spectrum":
+            let colors: [Color] = [.purple,.blue,.cyan,.green,.yellow,.orange,.red]
+            for (i,color) in colors.enumerated() { c.fill(Path(CGRect(x:Double(i)*14,y:25,width:14,height:50)),with:.color(color)) }
+        case "compare":
+            line(CGPoint(x:5,y:50),CGPoint(x:95,y:50),arrow:true)
+            line(CGPoint(x:95,y:50),CGPoint(x:5,y:50),arrow:true)
+            for x in [5.0,95.0] { line(CGPoint(x:x,y:30),CGPoint(x:x,y:70)) }
+        case "gravity":
+            for i in 0...6 {
+                let y = Double(i)*15+5
+                curve(CGPoint(x:0,y:y),CGPoint(x:100,y:y),CGPoint(x:35,y:y+20),CGPoint(x:65,y:y+20))
+                let x = Double(i)*15+5
+                curve(CGPoint(x:x,y:0),CGPoint(x:x,y:100),CGPoint(x:x+(50-x)*0.5,y:35),CGPoint(x:x+(50-x)*0.5,y:65))
+            }
+        case "heat":
+            for x in [20.0,50.0,80.0] { curve(CGPoint(x:x,y:95),CGPoint(x:x,y:5),CGPoint(x:x-20,y:65),CGPoint(x:x+20,y:35)) }
+        case "water":
+            for (x,y,r) in [(30.0,45.0,18.0),(70.0,25.0,10.0),(70.0,75.0,14.0)] {
+                let p = Path(ellipseIn:CGRect(x:x-r,y:y-r,width:r*2,height:r*2))
+                c.fill(p,with:.color(.white.opacity(0.22))); stroke(p)
+            }
+        default: break
+        }
     }
 }
