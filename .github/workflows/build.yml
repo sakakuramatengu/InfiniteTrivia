@@ -24,13 +24,11 @@ jobs:
           unzip -q Sources/TriviaImages/Space_Manga_Assets_003.zip -d "$RUNNER_TEMP/manga-assets"
           unzip -q Sources/TriviaImages/Space_Manga_Assets_004.zip -d "$RUNNER_TEMP/manga-assets"
           rm Sources/TriviaImages/Space_Manga_Assets_00{1,2,3,4}.zip
-          swift Scripts/CompressImages.swift
-          rm Sources/TriviaImages/*KB.jpg Sources/TriviaImages/saturn.jpg
-          for archive in Sources/TriviaImages/'[Images]'*.zip; do
-            [ -f "$archive" ] || continue
-            unzip -o "$archive" -d Sources/TriviaImages
+          for archive in Sources/TriviaImages/EarthNature_Manga_Assets_00{1,2,3}.zip; do
+            unzip -q "$archive" -d "$RUNNER_TEMP/manga-assets"
             rm "$archive"
           done
+          rm -f Sources/TriviaImages/*.jpg Sources/TriviaImages/'[Images]'*.zip
       - name: Install XcodeGen
         run: |
           set -e
@@ -58,7 +56,6 @@ jobs:
           test -s Payload/InfiniteTrivia.app/TitleBackground.png
           mkdir -p Payload/InfiniteTrivia.app/TriviaData Payload/InfiniteTrivia.app/TriviaImages
           cp Sources/TriviaData/*.json Payload/InfiniteTrivia.app/TriviaData/
-          cp Sources/TriviaImages/*.jpg Payload/InfiniteTrivia.app/TriviaImages/
           mkdir -p Payload/InfiniteTrivia.app/MangaAssets
           find "$RUNNER_TEMP/manga-assets" -type f -name '*.png' -exec cp {} Payload/InfiniteTrivia.app/MangaAssets/ \;
           cp Sources/TriviaScenes.json Payload/InfiniteTrivia.app/TriviaScenes.json
@@ -70,25 +67,20 @@ jobs:
           root = pathlib.Path('Payload/InfiniteTrivia.app')
           records = [x for p in (root/'TriviaData').glob('*.json') for x in json.loads(p.read_text())]
           scenes = json.loads((root/'TriviaScenes.json').read_text())
-          assert len(scenes) == 100
-          assert set(scenes) <= {x['id'] for x in records}
-          assert len(list((root/'MangaAssets').glob('*.png'))) == 76
+          assert len(scenes) == 200
+          assert set(scenes) == {x['id'] for x in records}
+          assert len(list((root/'MangaAssets').glob('*.png'))) == 146
           for scene in scenes.values():
               for asset in scene['assets']:
                   assert (root/'MangaAssets'/(asset['name']+'.png')).is_file(), asset
           assert len(records) == len({x['id'] for x in records}) == 200
-          images = {x['imageName'] for x in records if x.get('imageName')}
-          expected = {f'02_{i:06d}.jpg' for i in range(1, 101)}
-          assert images == expected | {'river.jpg'}
-          assert {p.name for p in (root/'TriviaImages').glob('*.jpg')} == images
-          for x in records:
-              if x['id'].startswith('SPACE-'):
-                  assert x['imageName'] == f"02_{int(x['id'].split('-')[-1]):06d}.jpg"
-          for name in images:
-              p = root/'TriviaImages'/name
-              assert p.read_bytes() == (pathlib.Path('Sources/TriviaImages')/name).read_bytes()
-              assert 0 < p.stat().st_size <= (15000 if name == 'river.jpg' else 5000)
-              assert p.read_bytes().startswith(b'\xff\xd8') and p.read_bytes().endswith(b'\xff\xd9')
+          assert not any(x.get('imageName') for x in records)
+          assert not list(root.rglob('*.jpg'))
+          kinds = {'orbit','rotation','axis','rays','shadow','magnetic','wave','spectrum','compare','gravity','heat','water'}
+          for scene in scenes.values():
+              assert scene['assets']
+              for d in scene.get('diagrams', []):
+                  assert d['kind'] in kinds and d['w'] > 0 and d['h'] > 0
           PY
           cmp Sources/TitleBackground.png Payload/InfiniteTrivia.app/TitleBackground.png
           /usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' Payload/InfiniteTrivia.app/Info.plist
