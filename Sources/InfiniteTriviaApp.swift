@@ -84,12 +84,11 @@ struct TriviaView: View {
                 .alert("出典について", isPresented: $sourceInfo) { Button("OK", role: .cancel) {} } message: { Text("試験データには出典との個別照合が未完了の項目があります。") }
                 .alert("URLをコピーしました", isPresented: $copied) { Button("OK", role: .cancel) {} }
                 .confirmationDialog("既読をリセットしますか？", isPresented: $reset) { Button("リセット", role: .destructive) { readIDs = ""; if !items.isEmpty { select(0) } } }
-                .alert("番号指定移動", isPresented: $jump) {
-                    TextField("番号", text: $jumpNumber).keyboardType(.numberPad)
-                    Button("移動") { if let n = Int(jumpNumber), n >= 1, n <= items.count { select(n - 1) } }
-                        .disabled(!(Int(jumpNumber).map { $0 >= 1 && $0 <= items.count } ?? false))
-                    Button("キャンセル", role: .cancel) {}
-                } message: { Text("1〜\(items.count)の番号を入力してください") }
+                .sheet(isPresented: $jump) {
+                    JumpNumberView(number: $jumpNumber, count: items.count, onCancel: { jump = false }, onMove: { n in jump = false; select(n - 1) })
+                        .presentationDetents([.height(240)])
+                        .presentationDragIndicator(.visible)
+                }
                 .task { load() }.onChange(of: genre) { _ in applyGenre() }
         }
     }
@@ -207,5 +206,33 @@ struct CurlCard<Content: View>: UIViewControllerRepresentable {
             busy = false
             if completed, let i = vc.viewControllers?.first?.view.tag { parent.onSelect(i) }
         }
+    }
+}
+
+private struct JumpNumberView: View {
+    @Binding var number: String
+    let count: Int
+    let onCancel: () -> Void
+    let onMove: (Int) -> Void
+    @FocusState private var focused: Bool
+    private var valid: Bool { Int(number).map { $0 >= 1 && $0 <= count } ?? false }
+    var body: some View {
+        VStack(spacing: 12) {
+            Text("番号指定移動").font(.headline)
+            Text("1〜\(count)の番号を入力してください").font(.subheadline)
+            TextField("番号", text: $number)
+                .font(.system(size: 17))
+                .keyboardType(.numberPad)
+                .focused($focused)
+                .padding(.horizontal, 12)
+                .frame(minHeight: 48)
+                .background(Color(uiColor: .secondarySystemBackground), in: RoundedRectangle(cornerRadius: 8))
+            HStack {
+                Button("キャンセル", action: onCancel)
+                Spacer()
+                Button("移動") { if let n = Int(number), valid { onMove(n) } }.disabled(!valid)
+            }.padding(.horizontal, 8)
+        }.padding(20)
+        .onAppear { focused = true }
     }
 }

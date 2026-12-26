@@ -68,7 +68,7 @@ jobs:
           root = pathlib.Path('Payload/InfiniteTrivia.app')
           records = [x for p in (root/'TriviaData').glob('*.json') for x in json.loads(p.read_text())]
           scenes = json.loads((root/'TriviaScenes.json').read_text())
-          assert len(scenes) == 25
+          assert len(scenes) == 52
           assert set(scenes) <= {x['id'] for x in records}
           assert len(list((root/'MangaAssets').glob('*.png'))) == 46
           for scene in scenes.values():
