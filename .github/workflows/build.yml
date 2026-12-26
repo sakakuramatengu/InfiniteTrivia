@@ -9,6 +9,8 @@ jobs:
     runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Apply Ver0.7 integration
         run: |
           unzip -q InfiniteTrivia_Ver0.7_integration.zip -d "$RUNNER_TEMP/ver07"
