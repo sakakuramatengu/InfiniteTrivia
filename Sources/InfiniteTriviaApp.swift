@@ -33,6 +33,7 @@ struct TriviaView: View {
     @State private var error = ""
     @State private var copied = false
     @State private var reset = false
+    @State private var turning = false
     @State private var jump = false
     @State private var jumpNumber = ""
     private var seen: Set<String> { Set(readIDs.split(separator: ",").map(String.init)) }
@@ -50,10 +51,10 @@ struct TriviaView: View {
                         Spacer()
                         Button { jumpNumber = String(index + 1); jump = true } label: {
                             Label("現在位置 \(index + 1) / \(items.count)", systemImage: "arrow.right.circle").font(.subheadline.bold())
-                        }
+                        }.disabled(turning)
                     }
                     ProgressView(value: Double(index + 1), total: Double(items.count))
-                    CurlCard(index: index, count: items.count, ids: items.map(\.id), onSelect: { select($0) }) { page in
+                    CurlCard(index: index, count: items.count, ids: items.map(\.id), onSelect: { select($0) }, onTransition: { turning = $0 }) { page in
                         let item = items[page]
                     ScrollView {
                         VStack(alignment: .leading, spacing: 8) {
@@ -72,20 +73,20 @@ struct TriviaView: View {
                     }.background(Color(uiColor: .secondarySystemBackground), in: RoundedRectangle(cornerRadius: 20))
                     }
                     HStack {
-                        Button { select(index - 1) } label: { Label("前へ", systemImage: "chevron.left") }.disabled(index == 0)
+                        Button { requestPage(index - 1) } label: { Label("前へ", systemImage: "chevron.left") }.disabled(index == 0)
                         Spacer()
                         Button { randomNext() } label: { Label("ランダム", systemImage: "shuffle") }
                         Spacer()
                         Button { next() } label: { Label("次へ", systemImage: "chevron.right") }
-                    }.buttonStyle(.bordered)
+                    }.buttonStyle(.bordered).disabled(turning)
                 }
             }.padding(.horizontal, 10).padding(.vertical, 4).navigationTitle("").navigationBarTitleDisplayMode(.inline)
-                .toolbar { ToolbarItem(placement: .navigationBarLeading) { Button(action: onBack) { Label("メニュー", systemImage: "chevron.left") } }; ToolbarItem(placement: .navigationBarTrailing) { Menu { Picker("ジャンル", selection: $genre) { Text("全ジャンル").tag("全ジャンル"); ForEach(Array(Set(allItems.map(\.genre))).sorted(), id: \.self) { g in Text("\(g)（\(allItems.filter { $0.genre == g }.count)件）").tag(g) } }; Button("出典について") { sourceInfo = true }; Button("既読をリセット", role: .destructive) { reset = true } } label: { Image(systemName: "gearshape") } } }
+                .toolbar { ToolbarItem(placement: .navigationBarLeading) { Button(action: onBack) { Label("メニュー", systemImage: "chevron.left") } }; ToolbarItem(placement: .navigationBarTrailing) { Menu { Picker("ジャンル", selection: $genre) { Text("全ジャンル").tag("全ジャンル"); ForEach(Array(Set(allItems.map(\.genre))).sorted(), id: \.self) { g in Text("\(g)（\(allItems.filter { $0.genre == g }.count)件）").tag(g) } }; Button("出典について") { sourceInfo = true }; Button("既読をリセット", role: .destructive) { reset = true } } label: { Image(systemName: "gearshape") }.disabled(turning) } }
                 .alert("出典について", isPresented: $sourceInfo) { Button("OK", role: .cancel) {} } message: { Text("試験データには出典との個別照合が未完了の項目があります。") }
                 .alert("URLをコピーしました", isPresented: $copied) { Button("OK", role: .cancel) {} }
                 .confirmationDialog("既読をリセットしますか？", isPresented: $reset) { Button("リセット", role: .destructive) { readIDs = ""; if !items.isEmpty { select(0) } } }
                 .sheet(isPresented: $jump) {
-                    JumpNumberView(number: $jumpNumber, count: items.count, onCancel: { jump = false }, onMove: { n in jump = false; select(n - 1) })
+                    JumpNumberView(number: $jumpNumber, count: items.count, onCancel: { jump = false }, onMove: { n in jump = false; requestPage(n - 1) })
                         .presentationDetents([.height(240)])
                         .presentationDragIndicator(.visible)
                 }
@@ -115,14 +116,19 @@ struct TriviaView: View {
         if let data = try? JSONEncoder().encode(saved), let json = String(data: data, encoding: .utf8) { genrePositions = json }
         var updated = seen; updated.insert(currentID); readIDs = updated.sorted().joined(separator: ",")
     }
+    private func requestPage(_ i: Int) {
+        guard !turning, items.indices.contains(i), i != index else { return }
+        turning = true
+        index = i
+    }
     private func next() {
-        guard !items.isEmpty else { return }
+        guard !turning, !items.isEmpty else { return }
         let order = (1...items.count).map { (index + $0) % items.count }
-        select(order.first(where: { !seen.contains(items[$0].id) }) ?? ((index + 1) % items.count))
+        requestPage(order.first(where: { !seen.contains(items[$0].id) }) ?? ((index + 1) % items.count))
     }
     private func randomNext() {
         let candidates = items.indices.filter { !seen.contains(items[$0].id) }
-        if let i = candidates.randomElement() ?? items.indices.filter({ $0 != index }).randomElement() { select(i) }
+        if let i = candidates.randomElement() ?? items.indices.filter({ $0 != index }).randomElement() { requestPage(i) }
     }
 }
 
@@ -160,6 +166,7 @@ struct CurlCard<Content: View>: UIViewControllerRepresentable {
     let ids: [String]
     let onSelect: (Int) -> Void
     var gestures = true
+    var onTransition: (Bool) -> Void = { _ in }
     @ViewBuilder let content: (Int) -> Content
     func makeCoordinator() -> Coordinator { Coordinator(self) }
     func makeUIViewController(context: Context) -> UIPageViewController {
@@ -178,7 +185,13 @@ struct CurlCard<Content: View>: UIViewControllerRepresentable {
         let old = vc.viewControllers?.first?.view.tag ?? index
         if changed || old != index {
             c.busy = true
-            vc.setViewControllers([c.page(index)], direction: index >= old ? .forward : .reverse, animated: !changed) { _ in c.busy = false }
+            vc.view.isUserInteractionEnabled = false
+            vc.setViewControllers([c.page(index)], direction: index >= old ? .forward : .reverse, animated: !changed) { _ in
+                c.busy = false
+                vc.view.isUserInteractionEnabled = true
+                if c.parent.gestures, !changed, let visible = vc.viewControllers?.first?.view.tag { c.parent.onSelect(visible) }
+                c.parent.onTransition(false)
+            }
         } else if gestures, let host = vc.viewControllers?.first as? UIHostingController<Content> {
             host.rootView = content(index)
         }
@@ -201,10 +214,11 @@ struct CurlCard<Content: View>: UIViewControllerRepresentable {
             let i = v.view.tag + 1
             return i < parent.count ? page(i) : nil
         }
-        func pageViewController(_ vc: UIPageViewController, willTransitionTo pendingViewControllers: [UIViewController]) { busy = true }
+        func pageViewController(_ vc: UIPageViewController, willTransitionTo pendingViewControllers: [UIViewController]) { busy = true; parent.onTransition(true) }
         func pageViewController(_ vc: UIPageViewController, didFinishAnimating finished: Bool, previousViewControllers: [UIViewController], transitionCompleted completed: Bool) {
             busy = false
             if completed, let i = vc.viewControllers?.first?.view.tag { parent.onSelect(i) }
+            parent.onTransition(false)
         }
     }
 }

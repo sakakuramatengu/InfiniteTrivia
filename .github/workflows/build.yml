@@ -16,6 +16,12 @@ jobs:
           unzip -q InfiniteTrivia_Ver0.7_integration.zip -d "$RUNNER_TEMP/ver07"
           git show e8f15d4836247d699eefe6caaab8cc5c4b43c1fd > .github/workflows/build.yml
           python3 "$RUNNER_TEMP/ver07/ver07_integration/apply.py" "$GITHUB_WORKSPACE"
+      - name: Apply Ver0.7.1 integration
+        run: |
+          cat InfiniteTrivia_Ver0.7.1_integration.zip.part{01,02,03} > "$RUNNER_TEMP/ver071.zip"
+          echo "53ff45999e02fbcdd40dc2daad82a1d680e8ed4e42a7fbf6ad33f00ffd69ab44  $RUNNER_TEMP/ver071.zip" | shasum -a 256 -c -
+          unzip -q "$RUNNER_TEMP/ver071.zip" -d "$RUNNER_TEMP/ver071"
+          python3 "$RUNNER_TEMP/ver071/ver071/apply.py" "$GITHUB_WORKSPACE"
       - run: test -s 'Sources/TriviaData/[Text]02_Space_001.json' && test -s 'Sources/TriviaData/[Text]03_EarthNature_001.json' && test -s Sources/TitleBackground.png
       - name: Prepare image assets
         run: |
@@ -39,6 +45,8 @@ jobs:
             unzip -q "$archive" -d "$RUNNER_TEMP/manga-assets"
             rm "$archive"
           done
+          unzip -q Sources/TriviaImages/Common_Manga_Assets_Ver071.zip -d "$RUNNER_TEMP/manga-assets"
+          rm Sources/TriviaImages/Common_Manga_Assets_Ver071.zip
           rm -f Sources/TriviaImages/*.jpg Sources/TriviaImages/'[Images]'*.zip
       - name: Install XcodeGen
         run: |
@@ -73,19 +81,20 @@ jobs:
           rm -f Payload/InfiniteTrivia.app/Trivia.json
           rm -f 'Payload/InfiniteTrivia.app/[Text]02_Space_001.json' 'Payload/InfiniteTrivia.app/[Text]03_EarthNature_001.json'
           rm -f 'Payload/InfiniteTrivia.app/[Text]01_Science_001.json' 'Payload/InfiniteTrivia.app/[Text]30_Math_001.json'
+          rm -f Payload/InfiniteTrivia.app/\[Text\]*.json
           rm -f Payload/InfiniteTrivia.app/*.jpg
           python3 - <<'PY'
           import json, pathlib
           root = pathlib.Path('Payload/InfiniteTrivia.app')
           records = [x for p in (root/'TriviaData').glob('*.json') for x in json.loads(p.read_text())]
           scenes = json.loads((root/'TriviaScenes.json').read_text())
-          assert len(scenes) == 400
+          assert len(scenes) == 700
           assert set(scenes) == {x['id'] for x in records}
-          assert len(list((root/'MangaAssets').glob('*.png'))) == 237
+          assert len(list((root/'MangaAssets').glob('*.png'))) == 481
           for scene in scenes.values():
               for asset in scene['assets']:
                   assert (root/'MangaAssets'/(asset['name']+'.png')).is_file(), asset
-          assert len(records) == len({x['id'] for x in records}) == 400
+          assert len(records) == len({x['id'] for x in records}) == 700
           assert not any(x.get('imageName') for x in records)
           assert not list(root.rglob('*.jpg'))
           kinds = {'orbit','rotation','axis','rays','shadow','magnetic','wave','spectrum','compare','gravity','heat','water'}
