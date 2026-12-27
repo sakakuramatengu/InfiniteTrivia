@@ -22,6 +22,10 @@ jobs:
           echo "53ff45999e02fbcdd40dc2daad82a1d680e8ed4e42a7fbf6ad33f00ffd69ab44  $RUNNER_TEMP/ver071.zip" | shasum -a 256 -c -
           unzip -q "$RUNNER_TEMP/ver071.zip" -d "$RUNNER_TEMP/ver071"
           python3 "$RUNNER_TEMP/ver071/ver071/apply.py" "$GITHUB_WORKSPACE"
+      - name: Restore valid RootView version labels
+        run: |
+          git show HEAD:Sources/RootView.swift > Sources/RootView.swift
+          python3 -c 'from pathlib import Path; p=Path("Sources/RootView.swift"); p.write_text(p.read_text().replace("Ver0.6","Ver0.7.1"))'
       - run: test -s 'Sources/TriviaData/[Text]02_Space_001.json' && test -s 'Sources/TriviaData/[Text]03_EarthNature_001.json' && test -s Sources/TitleBackground.png
       - name: Prepare image assets
         run: |
