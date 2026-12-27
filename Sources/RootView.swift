@@ -3,6 +3,7 @@ import UIKit
 
 struct RootView: View {
     @State private var screen = 0
+    @State private var selectedGenres: Set<String> = []
     private let gold = Color(red: 0.96, green: 0.82, blue: 0.55)
     var body: some View {
         ZStack {
@@ -10,9 +11,10 @@ struct RootView: View {
                 TitleScreen { withAnimation(.easeInOut(duration: 0.35)) { screen = 1 } }
                     .transition(.opacity)
             } else {
-                CurlCard(index: screen - 1, count: 2, ids: ["menu", "cards"], onSelect: { _ in }, gestures: false) { page in
+                CurlCard(index: screen - 1, count: 3, ids: ["menu", "genres", "cards"], onSelect: { _ in }, gestures: false) { page in
                     if page == 0 { menu }
-                    else { TriviaView(onBack: { screen = 1 }) }
+                    else if page == 1 { GenreSelectionView(onBack: { screen = 1 }, onStart: { chosen in selectedGenres = chosen; screen = 3 }) }
+                    else { TriviaView(onBack: { screen = 2 }, selectedGenres: selectedGenres) }
                 }.transition(.opacity)
             }
         }
@@ -30,7 +32,7 @@ struct RootView: View {
                 mode("スワイプモード", "SWIPE MODE", "上下スワイプで雑学を探索", "arrow.up.arrow.down")
                 mode("AI雑学", "AI TRIVIA", "AIで知識をさらに深める", "sparkles")
                 mode("設定", "SETTINGS", "アプリの各種設定", "gearshape")
-                Text("収録雑学数：\((try? TriviaStore.load().count) ?? 0)件  ·  Ver0.6").font(.caption).foregroundStyle(.white.opacity(0.5))
+                Text("収録雑学数：\((try? TriviaStore.load().count) ?? 0)件  ·  Ver0.7.2").font(.caption).foregroundStyle(.white.opacity(0.5))
             }.padding(24)
         }.foregroundStyle(gold)
         .background(Color(red: 0.03, green: 0.09, blue: 0.18).ignoresSafeArea())
@@ -80,7 +82,7 @@ struct TitleScreen: View {
                         .foregroundStyle(gold)
                         .opacity(reduceMotion ? 1 : 0.25 + 0.75 * (1 + cos(phase))/2)
                 }.position(x: geo.size.width/2, y: geo.size.height*0.80)
-                Text("Ver0.6").font(.caption).foregroundStyle(gold.opacity(0.7))
+                Text("Ver0.7.2").font(.caption).foregroundStyle(gold.opacity(0.7))
                     .position(x: geo.size.width/2, y: geo.size.height*0.94)
             }.frame(maxWidth: .infinity, maxHeight: .infinity).contentShape(Rectangle())
             .onTapGesture(perform: onStart)

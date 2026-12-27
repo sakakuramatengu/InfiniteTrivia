@@ -21,6 +21,7 @@ struct Trivia: Codable, Identifiable {
 }
 struct TriviaView: View {
     var onBack: () -> Void = {}
+    var selectedGenres: Set<String> = []
     @AppStorage("readIDs") private var readIDs = ""
     @AppStorage("currentID") private var currentID = ""
     @AppStorage("genrePositions") private var genrePositions = "{}"
@@ -81,7 +82,7 @@ struct TriviaView: View {
                     }.buttonStyle(.bordered).disabled(turning)
                 }
             }.padding(.horizontal, 10).padding(.vertical, 4).navigationTitle("").navigationBarTitleDisplayMode(.inline)
-                .toolbar { ToolbarItem(placement: .navigationBarLeading) { Button(action: onBack) { Label("メニュー", systemImage: "chevron.left") } }; ToolbarItem(placement: .navigationBarTrailing) { Menu { Picker("ジャンル", selection: $genre) { Text("全ジャンル").tag("全ジャンル"); ForEach(Array(Set(allItems.map(\.genre))).sorted(), id: \.self) { g in Text("\(g)（\(allItems.filter { $0.genre == g }.count)件）").tag(g) } }; Button("出典について") { sourceInfo = true }; Button("既読をリセット", role: .destructive) { reset = true } } label: { Image(systemName: "gearshape") }.disabled(turning) } }
+                .toolbar { ToolbarItem(placement: .navigationBarLeading) { Button(action: onBack) { Label("ジャンル選択", systemImage: "chevron.left") }.disabled(turning) }; ToolbarItem(placement: .navigationBarTrailing) { Menu { Button("出典について") { sourceInfo = true }; Button("既読をリセット", role: .destructive) { reset = true } } label: { Image(systemName: "gearshape") }.disabled(turning) } }
                 .alert("出典について", isPresented: $sourceInfo) { Button("OK", role: .cancel) {} } message: { Text("試験データには出典との個別照合が未完了の項目があります。") }
                 .alert("URLをコピーしました", isPresented: $copied) { Button("OK", role: .cancel) {} }
                 .confirmationDialog("既読をリセットしますか？", isPresented: $reset) { Button("リセット", role: .destructive) { readIDs = ""; if !items.isEmpty { select(0) } } }
@@ -90,7 +91,7 @@ struct TriviaView: View {
                         .presentationDetents([.height(240)])
                         .presentationDragIndicator(.visible)
                 }
-                .task { load() }.onChange(of: genre) { _ in applyGenre() }
+                .task { load() }
         }
     }
     private func load() {
@@ -102,9 +103,10 @@ struct TriviaView: View {
     }
     private func applyGenre() {
         let saved = (try? JSONDecoder().decode([String: String].self, from: Data(genrePositions.utf8))) ?? [:]
-        let previous = saved[genre] ?? (activeGenre.isEmpty ? currentID : "")
-        activeGenre = genre
-        items = genre == "全ジャンル" ? allItems : allItems.filter { $0.genre == genre }
+        let available = Set(allItems.map(\.genre))
+        activeGenre = selectedGenres == available ? "全ジャンル" : selectedGenres.sorted().joined(separator: "|")
+        let previous = saved[activeGenre] ?? (genre == activeGenre ? currentID : "")
+        items = allItems.filter { selectedGenres.contains($0.genre) }
         index = 0
         if !items.isEmpty { select(items.firstIndex(where: { $0.id == previous }) ?? 0) }
     }
