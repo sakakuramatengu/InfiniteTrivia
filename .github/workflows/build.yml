@@ -28,7 +28,7 @@ jobs:
           git show HEAD:Sources/RootView.swift > Sources/RootView.swift
           git show HEAD:Sources/InfiniteTriviaApp.swift > Sources/InfiniteTriviaApp.swift
           git show HEAD:Sources/GenreSelectionView.swift > Sources/GenreSelectionView.swift
-          python3 -c 'from pathlib import Path; p=Path("project.yml"); s=p.read_text(); import re; s=re.sub(r"(MARKETING_VERSION:).*", r"\1 \"0.7.2\"", s); s=re.sub(r"(CURRENT_PROJECT_VERSION:).*", r"\1 \"15\"", s); p.write_text(s)'
+          python3 -c 'from pathlib import Path; import re; p=Path("project.yml"); s=p.read_text(); s=re.sub(r"MARKETING_VERSION:.*", "MARKETING_VERSION: "+chr(39)+"0.7.2"+chr(39), s); s=re.sub(r"CURRENT_PROJECT_VERSION:.*", "CURRENT_PROJECT_VERSION: "+chr(39)+"15"+chr(39), s); p.write_text(s); print(s)'
       - run: test -s 'Sources/TriviaData/[Text]02_Space_001.json' && test -s 'Sources/TriviaData/[Text]03_EarthNature_001.json' && test -s Sources/TitleBackground.png
       - name: Prepare image assets
         run: |
@@ -116,6 +116,7 @@ jobs:
           cmp Sources/TitleBackground.png Payload/InfiniteTrivia.app/TitleBackground.png
           /usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' Payload/InfiniteTrivia.app/Info.plist
           version=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' Payload/InfiniteTrivia.app/Info.plist)
+          echo "Package version: $version"
           [[ "$version" =~ ^[0-9]+(\.[0-9]+)+$ ]] || exit 1
           name="InfiniteTrivia_v${version}"
           zip -qry "${name}.ipa" Payload
