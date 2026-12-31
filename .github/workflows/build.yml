@@ -11,50 +11,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Apply Ver0.7 integration
-        run: |
-          git show e8ba4ceb1db0e14b9b67fe47408ef192110ffee0:Sources/RootView.swift > Sources/RootView.swift
-          unzip -q InfiniteTrivia_Ver0.7_integration.zip -d "$RUNNER_TEMP/ver07"
-          git show e8f15d4836247d699eefe6caaab8cc5c4b43c1fd > .github/workflows/build.yml
-          python3 "$RUNNER_TEMP/ver07/ver07_integration/apply.py" "$GITHUB_WORKSPACE"
-      - name: Apply Ver0.7.1 integration
-        run: |
-          cat InfiniteTrivia_Ver0.7.1_integration.zip.part{01,02,03} > "$RUNNER_TEMP/ver071.zip"
-          echo "53ff45999e02fbcdd40dc2daad82a1d680e8ed4e42a7fbf6ad33f00ffd69ab44  $RUNNER_TEMP/ver071.zip" | shasum -a 256 -c -
-          unzip -q "$RUNNER_TEMP/ver071.zip" -d "$RUNNER_TEMP/ver071"
-          python3 "$RUNNER_TEMP/ver071/ver071/apply.py" "$GITHUB_WORKSPACE"
-      - name: Apply Ver0.7.2 UI and version
-        run: |
-          git show HEAD:Sources/RootView.swift > Sources/RootView.swift
-          git show HEAD:Sources/InfiniteTriviaApp.swift > Sources/InfiniteTriviaApp.swift
-          git show HEAD:Sources/GenreSelectionView.swift > Sources/GenreSelectionView.swift
-          python3 -c 'from pathlib import Path; import re; p=Path("project.yml"); s=p.read_text(); s=re.sub(r"MARKETING_VERSION:.*", "MARKETING_VERSION: "+chr(39)+"0.7.2"+chr(39), s); s=re.sub(r"CURRENT_PROJECT_VERSION:.*", "CURRENT_PROJECT_VERSION: "+chr(39)+"15"+chr(39), s); p.write_text(s); print(s)'
-      - run: test -s 'Sources/TriviaData/[Text]02_Space_001.json' && test -s 'Sources/TriviaData/[Text]03_EarthNature_001.json' && test -s Sources/TitleBackground.png
-      - name: Prepare image assets
-        run: |
-          unzip -o Sources/TriviaImages/InfiniteTrivia_Ver0.3_assets.zip -d Sources/TriviaImages
-          mkdir -p Sources/Assets.xcassets/AppIcon.appiconset
-          mv Sources/TriviaImages/AppIcon.png Sources/Assets.xcassets/AppIcon.appiconset/
-          printf '%s' '{"images":[{"filename":"AppIcon.png","idiom":"universal","platform":"ios","size":"1024x1024"}],"info":{"author":"xcode","version":1}}' > Sources/Assets.xcassets/AppIcon.appiconset/Contents.json
-          printf '%s' '{"info":{"author":"xcode","version":1}}' > Sources/Assets.xcassets/Contents.json
-          rm Sources/TriviaImages/InfiniteTrivia_Ver0.3_assets.zip Sources/Trivia.json
-          mkdir -p "$RUNNER_TEMP/manga-assets"
-          unzip -q Sources/TriviaImages/Space_Manga_Assets_001.zip -d "$RUNNER_TEMP/manga-assets"
-          unzip -q Sources/TriviaImages/Space_Manga_Assets_002.zip -d "$RUNNER_TEMP/manga-assets"
-          unzip -q Sources/TriviaImages/Space_Manga_Assets_003.zip -d "$RUNNER_TEMP/manga-assets"
-          unzip -q Sources/TriviaImages/Space_Manga_Assets_004.zip -d "$RUNNER_TEMP/manga-assets"
-          rm Sources/TriviaImages/Space_Manga_Assets_00{1,2,3,4}.zip
-          for archive in Sources/TriviaImages/EarthNature_Manga_Assets_00{1,2,3}.zip; do
-            unzip -q "$archive" -d "$RUNNER_TEMP/manga-assets"
-            rm "$archive"
-          done
-          for archive in Sources/TriviaImages/Science_Manga_Assets_00{1,2,3,4,5}.zip Sources/TriviaImages/Math_Manga_Assets_00{1,2}.zip; do
-            unzip -q "$archive" -d "$RUNNER_TEMP/manga-assets"
-            rm "$archive"
-          done
-          unzip -q Sources/TriviaImages/Common_Manga_Assets_Ver071.zip -d "$RUNNER_TEMP/manga-assets"
-          rm Sources/TriviaImages/Common_Manga_Assets_Ver071.zip
-          rm -f Sources/TriviaImages/*.jpg Sources/TriviaImages/'[Images]'*.zip
+      - name: Validate source data
+        run: python3 Scripts/validate_data.py Sources
       - name: Install XcodeGen
         run: |
           set -e
@@ -80,42 +38,18 @@ jobs:
           cp -R build/Build/Products/Release-iphoneos/InfiniteTrivia.app Payload/
           cp Sources/TitleBackground.png Payload/InfiniteTrivia.app/TitleBackground.png
           test -s Payload/InfiniteTrivia.app/TitleBackground.png
-          mkdir -p Payload/InfiniteTrivia.app/TriviaData Payload/InfiniteTrivia.app/TriviaImages
+          mkdir -p Payload/InfiniteTrivia.app/TriviaData
           cp Sources/TriviaData/*.json Payload/InfiniteTrivia.app/TriviaData/
           mkdir -p Payload/InfiniteTrivia.app/MangaAssets
-          find "$RUNNER_TEMP/manga-assets" -type f -name '*.png' -exec cp {} Payload/InfiniteTrivia.app/MangaAssets/ \;
+          cp Sources/MangaAssets/*.png Payload/InfiniteTrivia.app/MangaAssets/
           cp Sources/TriviaScenes.json Payload/InfiniteTrivia.app/TriviaScenes.json
-          rm -f Payload/InfiniteTrivia.app/Trivia.json
-          rm -f 'Payload/InfiniteTrivia.app/[Text]02_Space_001.json' 'Payload/InfiniteTrivia.app/[Text]03_EarthNature_001.json'
-          rm -f 'Payload/InfiniteTrivia.app/[Text]01_Science_001.json' 'Payload/InfiniteTrivia.app/[Text]30_Math_001.json'
-          rm -f Payload/InfiniteTrivia.app/\[Text\]*.json
-          rm -f Payload/InfiniteTrivia.app/*.jpg
-          python3 - <<'PY'
-          import json, pathlib
-          root = pathlib.Path('Payload/InfiniteTrivia.app')
-          records = [x for p in (root/'TriviaData').glob('*.json') for x in json.loads(p.read_text())]
-          scenes = json.loads((root/'TriviaScenes.json').read_text())
-          assert len(scenes) == 700
-          assert set(scenes) == {x['id'] for x in records}
-          assert len(list((root/'MangaAssets').glob('*.png'))) == 481
-          for scene in scenes.values():
-              for asset in scene['assets']:
-                  assert (root/'MangaAssets'/(asset['name']+'.png')).is_file(), asset
-          assert len(records) == len({x['id'] for x in records}) == 700
-          assert not any(x.get('imageName') for x in records)
-          assert not list(root.rglob('*.jpg'))
-          kinds = {'orbit','rotation','axis','rays','shadow','magnetic','wave','spectrum','compare','gravity','heat','water'}
-          import re
-          kinds |= set(re.findall(r'"([a-z_]+)"', '\n'.join(l for l in pathlib.Path('Sources/MathDiagramRenderer.swift').read_text().splitlines() if 'case ' in l)))
-          assert len(kinds) == 43
-          for scene in scenes.values():
-              assert scene['assets'] or scene.get('diagrams')
-              for d in scene.get('diagrams', []):
-                  assert d['kind'] in kinds and d['w'] > 0 and d['h'] > 0
-          PY
+          python3 Scripts/validate_data.py Payload/InfiniteTrivia.app --reference Sources
           cmp Sources/TitleBackground.png Payload/InfiniteTrivia.app/TitleBackground.png
-          /usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' Payload/InfiniteTrivia.app/Info.plist
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' Payload/InfiniteTrivia.app/Info.plist)" = com.local.infinitetrivia
+          test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' Payload/InfiniteTrivia.app/Info.plist)" = 16
+          test "$(/usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' Payload/InfiniteTrivia.app/Info.plist)" = 16.0
           version=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' Payload/InfiniteTrivia.app/Info.plist)
+          test "$version" = 0.7.3
           echo "Package version: $version"
           [[ "$version" =~ ^[0-9]+(\.[0-9]+)+$ ]] || exit 1
           name="InfiniteTrivia_v${version}"

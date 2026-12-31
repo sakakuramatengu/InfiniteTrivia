@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "MATH-0000001",
+    "genre": "数学・数字",
+    "title": "0.999…は1と等しい",
+    "teaser": "0.999…は1と等しい。その理由は？",
+    "detail": "差が正なら小数の桁を十分増やすことでその差より小さくできるため、差は0になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BE%AA%E7%92%B0%E5%B0%8F%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000002",
+    "genre": "数学・数字",
+    "title": "素数は無限にある",
+    "teaser": "素数は無限にある。その理由は？",
+    "detail": "有限個の素数を全部掛けて1を足すと、どの素数でも割り切れない数になる。その数の素因数は元の一覧にない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B4%A0%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000003",
+    "genre": "数学・数字",
+    "title": "2は唯一の偶数の素数",
+    "teaser": "2は唯一の偶数の素数。その理由は？",
+    "detail": "2より大きな偶数は必ず2で割り切れるため、1と自分自身以外の約数を持つ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B4%A0%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000004",
+    "genre": "数学・数字",
+    "title": "1は素数ではない",
+    "teaser": "1は素数ではない。その理由は？",
+    "detail": "素数は正の約数をちょうど二つ持つ整数と定義される。1の正の約数は一つしかない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B4%A0%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000005",
+    "genre": "数学・数字",
+    "title": "負の数同士の積は正になる",
+    "teaser": "負の数同士の積は正になる。その理由は？",
+    "detail": "分配法則を負の数にも保つには、例えばマイナス3とマイナス2の積を6とする必要がある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E8%B2%A0%E3%81%AE%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000006",
+    "genre": "数学・数字",
+    "title": "0で割ることはできない",
+    "teaser": "0で割ることはできない。その理由は？",
+    "detail": "割り算は掛け算の逆操作だが、0にどんな数を掛けても0になるため、通常の実数では商を一意に定められない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%99%A4%E6%B3%95",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000007",
+    "genre": "数学・数字",
+    "title": "9の倍数は各桁の和も9の倍数",
+    "teaser": "9の倍数は各桁の和も9の倍数。その理由は？",
+    "detail": "10を9で割った余りが1なので、十進法の各桁の重みを1に置き換えても9で割った余りは変わらない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%80%8D%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000008",
+    "genre": "数学・数字",
+    "title": "平方数の末尾は限られる",
+    "teaser": "平方数の末尾は限られる。その理由は？",
+    "detail": "整数を二乗した結果の一の位は0、1、4、5、6、9のいずれかになる。一の位だけを二乗すれば確認できる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E6%96%B9%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000009",
+    "genre": "数学・数字",
+    "title": "完全数6は約数の和でできる",
+    "teaser": "完全数6は約数の和でできる。その理由は？",
+    "detail": "自分自身を除いた正の約数1、2、3の和が6になる。この性質を持つ正整数を完全数と呼ぶ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AE%8C%E5%85%A8%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000010",
+    "genre": "数学・数字",
+    "title": "1729は二通りの立方数の和",
+    "teaser": "1729は二通りの立方数の和。その理由は？",
+    "detail": "1729は1の三乗と12の三乗の和でも、9の三乗と10の三乗の和でもある。この性質を持つ最小の正整数である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%AF%E3%82%B7%E3%83%BC%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000011",
+    "genre": "数学・数字",
+    "title": "素因数分解は一意に決まる",
+    "teaser": "素因数分解は一意に決まる。その仕組みは？",
+    "detail": "12は2×2×3と表せる。1より大きい整数は素数の積に分解でき、並べる順序を除けばその組合せは一つしかない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B4%A0%E5%9B%A0%E6%95%B0%E5%88%86%E8%A7%A3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000012",
+    "genre": "数学・数字",
+    "title": "最大公約数は余りで求められる",
+    "teaser": "最大公約数は余りで求められる。その仕組みは？",
+    "detail": "48を18で割ると余り12、18を12で割ると余り6、12を6で割ると余り0。最後の非零の余り6が最大公約数になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%A6%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%83%E3%83%89%E3%81%AE%E4%BA%92%E9%99%A4%E6%B3%95",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000013",
+    "genre": "数学・数字",
+    "title": "最小公倍数と最大公約数には関係がある",
+    "teaser": "最小公倍数と最大公約数には関係がある。その仕組みは？",
+    "detail": "正整数12と18の最大公約数は6、最小公倍数は36。その積216は元の二数の積と一致する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%80%E5%B0%8F%E5%85%AC%E5%80%8D%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000014",
+    "genre": "数学・数字",
+    "title": "双子素数には未解決問題がある",
+    "teaser": "双子素数には未解決問題がある。その仕組みは？",
+    "detail": "11と13のように差が2の素数を双子素数という。無限に存在するかは証明されていない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8F%8C%E5%AD%90%E7%B4%A0%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000015",
+    "genre": "数学・数字",
+    "title": "メルセンヌ素数は特殊な形を持つ",
+    "teaser": "メルセンヌ素数は特殊な形を持つ。その仕組みは？",
+    "detail": "2のべき乗から1を引いた数のうち素数になるものをいう。2の指数が素数でも結果が素数とは限らない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%AB%E3%82%BB%E3%83%B3%E3%83%8C%E7%B4%A0%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000016",
+    "genre": "数学・数字",
+    "title": "三角数は点を三角形に並べた数",
+    "teaser": "三角数は点を三角形に並べた数。その仕組みは？",
+    "detail": "1、3、6、10と増える数は点を三角形に並べると現れる。第n項はn(n+1)/2で求められる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000017",
+    "genre": "数学・数字",
+    "title": "連続する奇数の和は平方数",
+    "teaser": "連続する奇数の和は平方数。その仕組みは？",
+    "detail": "1+3+5+7=16。正方形の外側にL字形の点を加えると次の正方形になり、最初のn個の奇数の和はn²になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E6%96%B9%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000018",
+    "genre": "数学・数字",
+    "title": "フィボナッチ数は前二項の和",
+    "teaser": "フィボナッチ数は前二項の和。その仕組みは？",
+    "detail": "1、1、2、3、5、8と続き、各項は直前の二項の和である。隣り合う項の比は黄金比に近づく。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%9C%E3%83%8A%E3%83%83%E3%83%81%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000019",
+    "genre": "数学・数字",
+    "title": "階乗は急速に大きくなる",
+    "teaser": "階乗は急速に大きくなる。その仕組みは？",
+    "detail": "5!は5×4×3×2×1で120。異なる5個の物を一列に並べる方法の数でもある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%9A%8E%E4%B9%97",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000020",
+    "genre": "数学・数字",
+    "title": "0の階乗は1",
+    "teaser": "0の階乗は1。その仕組みは？",
+    "detail": "0!を1と定義すると1!=1×0!という関係が成立する。何も選ばない並べ方が一通りという考え方とも一致する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%9A%8E%E4%B9%97",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000021",
+    "genre": "数学・数字",
+    "title": "円周率は無理数",
+    "teaser": "円周率は無理数。その仕組みは？",
+    "detail": "円周を直径で割った値はπであり、整数の比では正確に表せない。小数表示は終わらず周期的にもならない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%86%86%E5%91%A8%E7%8E%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000022",
+    "genre": "数学・数字",
+    "title": "平方根2は無理数",
+    "teaser": "平方根2は無理数。その仕組みは？",
+    "detail": "一辺1の正方形の対角線は√2。これを既約分数と仮定すると分子と分母がともに偶数になる矛盾が生じる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/2%E3%81%AE%E5%B9%B3%E6%96%B9%E6%A0%B9",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000023",
+    "genre": "数学・数字",
+    "title": "負の数の平方根を扱う数がある",
+    "teaser": "負の数の平方根を扱う数がある。その仕組みは？",
+    "detail": "i²=-1となる数iを導入すると実数だけでは解けない方程式も扱える。電気工学などでも複素数は使われる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E8%99%9A%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000024",
+    "genre": "数学・数字",
+    "title": "絶対値は原点からの距離",
+    "teaser": "絶対値は原点からの距離。その仕組みは？",
+    "detail": "-5と5の絶対値はどちらも5。数直線上で原点からどれだけ離れているかを表すので負にはならない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B5%B6%E5%AF%BE%E5%80%A4",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000025",
+    "genre": "数学・数字",
+    "title": "指数が0なら値は1",
+    "teaser": "指数が0なら値は1。その仕組みは？",
+    "detail": "2³÷2³は1であり指数法則では2⁰となる。一般に0でない数の0乗は1である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%86%AA%E4%B9%97",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000026",
+    "genre": "数学・数字",
+    "title": "負の指数は逆数を表す",
+    "teaser": "負の指数は逆数を表す。その仕組みは？",
+    "detail": "2の-3乗は1/8。指数を1減らすごとに2で割る規則を0より下にも延長したものだ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%86%AA%E4%B9%97",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000027",
+    "genre": "数学・数字",
+    "title": "対数は指数を逆に求める",
+    "teaser": "対数は指数を逆に求める。その仕組みは？",
+    "detail": "10を何乗すると1000になるかという問いの答えは3。対数は掛け算を足し算に変える性質を持つ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AF%BE%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000028",
+    "genre": "数学・数字",
+    "title": "指数関数は倍増を表せる",
+    "teaser": "指数関数は倍増を表せる。その仕組みは？",
+    "detail": "毎回2倍になる量は1、2、4、8と増える。一定量ずつ増える直線的な変化とは異なり、増加幅も大きくなる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8C%87%E6%95%B0%E9%96%A2%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000029",
+    "genre": "数学・数字",
+    "title": "複利は利息にも利息がつく",
+    "teaser": "複利は利息にも利息がつく。その仕組みは？",
+    "detail": "元金100円が毎年10%増えると2年後は121円。単利なら120円であり、差は期間が長いほど広がる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E8%A4%87%E5%88%A9",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000030",
+    "genre": "数学・数字",
+    "title": "百分率の増減は打ち消し合わない",
+    "teaser": "百分率の増減は打ち消し合わない。その仕組みは？",
+    "detail": "100を20%増やすと120、その後20%減らすと96。割合を掛ける基準が変わるため元には戻らない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E5%88%86%E7%8E%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000031",
+    "genre": "数学・数字",
+    "title": "三角形の内角の和は180度",
+    "teaser": "三角形の内角の和は180度。その仕組みは？",
+    "detail": "平面上の三角形では頂点を通る平行線を引くと三つの角が一直線上に並ぶ。球面ではこの性質は一般に成立しない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E5%BD%A2",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000032",
+    "genre": "数学・数字",
+    "title": "球面の三角形は180度を超えうる",
+    "teaser": "球面の三角形は180度を超えうる。その仕組みは？",
+    "detail": "北極と赤道上の経度差90度の二点を大円で結ぶと三つの角が90度になり、合計270度になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%90%83%E9%9D%A2%E4%B8%89%E8%A7%92%E6%B3%95",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000033",
+    "genre": "数学・数字",
+    "title": "ピタゴラスの定理は直角三角形に成立",
+    "teaser": "ピタゴラスの定理は直角三角形に成立。その仕組みは？",
+    "detail": "直角を挟む辺が3と4なら斜辺は5。二辺の平方の和が斜辺の平方に等しいため距離の計算にも使える。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%82%BF%E3%82%B4%E3%83%A9%E3%82%B9%E3%81%AE%E5%AE%9A%E7%90%86",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000034",
+    "genre": "数学・数字",
+    "title": "相似な図形の面積は倍率の二乗",
+    "teaser": "相似な図形の面積は倍率の二乗。その仕組みは？",
+    "detail": "一辺を2倍にした正方形の面積は4倍。形を保った拡大では縦と横の両方が同じ倍率で増える。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E4%BC%BC",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000035",
+    "genre": "数学・数字",
+    "title": "体積は倍率の三乗で増える",
+    "teaser": "体積は倍率の三乗で増える。その仕組みは？",
+    "detail": "一辺2倍の立方体は体積8倍になる。大型の動物や建造物で表面積と体積の比が変わる理由でもある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BD%93%E7%A9%8D",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000036",
+    "genre": "数学・数字",
+    "title": "円の面積は半径の二乗に比例",
+    "teaser": "円の面積は半径の二乗に比例。その仕組みは？",
+    "detail": "半径が2倍なら面積は4倍。円を細かい扇形に分けて交互に並べると底辺πr、高さrの長方形に近づく。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%86%86",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000037",
+    "genre": "数学・数字",
+    "title": "球の表面積は大円の面積の4倍",
+    "teaser": "球の表面積は大円の面積の4倍。その仕組みは？",
+    "detail": "半径rの球の表面積は4πr²。中心を通る平面で切った円の面積πr²のちょうど4倍になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%90%83",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000038",
+    "genre": "数学・数字",
+    "title": "正多面体は5種類しかない",
+    "teaser": "正多面体は5種類しかない。その仕組みは？",
+    "detail": "同じ正多角形が各頂点に同じように集まる凸多面体は正四面体、立方体、正八面体、正十二面体、正二十面体の五つだけ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AD%A3%E5%A4%9A%E9%9D%A2%E4%BD%93",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000039",
+    "genre": "数学・数字",
+    "title": "多面体には頂点と辺と面の関係がある",
+    "teaser": "多面体には頂点と辺と面の関係がある。その仕組みは？",
+    "detail": "凸多面体では頂点数V、辺数E、面数FについてV-E+F=2。立方体なら8-12+6=2となる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%A4%E3%83%A9%E3%83%BC%E3%81%AE%E5%A4%9A%E9%9D%A2%E4%BD%93%E5%AE%9A%E7%90%86",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000040",
+    "genre": "数学・数字",
+    "title": "六角形は平面を隙間なく埋められる",
+    "teaser": "六角形は平面を隙間なく埋められる。その仕組みは？",
+    "detail": "正六角形の内角は120度なので三つ集まると360度になる。正三角形と正方形も単独で平面を埋められる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E9%9D%A2%E5%85%85%E5%A1%AB",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000041",
+    "genre": "数学・数字",
+    "title": "メビウスの帯には表裏の区別がない",
+    "teaser": "メビウスの帯には表裏の区別がない。その仕組みは？",
+    "detail": "紙帯を半回転ひねって端をつなぐと、面に沿って進むだけで元の裏側に到達できる。境界も一本になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%93%E3%82%A6%E3%82%B9%E3%81%AE%E5%B8%AF",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000042",
+    "genre": "数学・数字",
+    "title": "クラインの壺は境界のない曲面",
+    "teaser": "クラインの壺は境界のない曲面。その仕組みは？",
+    "detail": "表裏を一貫して区別できない閉曲面である。通常の三次元空間で描くと自己交差するが、四次元空間では交差なしに表せる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%AE%E5%A3%BA",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000043",
+    "genre": "数学・数字",
+    "title": "フラクタルは拡大しても似た形が現れる",
+    "teaser": "フラクタルは拡大しても似た形が現れる。その仕組みは？",
+    "detail": "シェルピンスキーの三角形は三角形の中央を繰り返し取り除いて作る。小さな部分にも全体と似た構造が現れる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%82%AF%E3%82%BF%E3%83%AB",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000044",
+    "genre": "数学・数字",
+    "title": "コッホ曲線は有限領域内で長さが無限になる",
+    "teaser": "コッホ曲線は有限領域内で長さが無限になる。その仕組みは？",
+    "detail": "線分を三等分して中央を二辺に置き換える操作を繰り返すと長さは毎回4/3倍になる。極限の曲線の長さは無限になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%83%E3%83%9B%E6%9B%B2%E7%B7%9A",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000045",
+    "genre": "数学・数字",
+    "title": "黄金比は約1.618",
+    "teaser": "黄金比は約1.618。その仕組みは？",
+    "detail": "長い部分と短い部分の比が全体と長い部分の比に等しいとき黄金比になる。自然や美術との関係には誇張された説明もある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%BB%84%E9%87%91%E6%AF%94",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000046",
+    "genre": "数学・数字",
+    "title": "三角関数は角度と辺の比を結ぶ",
+    "teaser": "三角関数は角度と辺の比を結ぶ。その仕組みは？",
+    "detail": "直角三角形でsinは対辺と斜辺の比、cosは隣辺と斜辺の比を表す。波や回転の計算にも利用される。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E9%96%A2%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000047",
+    "genre": "数学・数字",
+    "title": "正弦波は円運動から作れる",
+    "teaser": "正弦波は円運動から作れる。その仕組みは？",
+    "detail": "円周上を一定速度で動く点の高さを時間に対して記録すると正弦波になる。振動や交流電流の基本モデルだ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AD%A3%E5%BC%A6%E6%B3%A2",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000048",
+    "genre": "数学・数字",
+    "title": "放物線は二次関数のグラフ",
+    "teaser": "放物線は二次関数のグラフ。その仕組みは？",
+    "detail": "y=x²のグラフは左右対称の放物線になる。空気抵抗を無視した斜め投射の軌道にも現れる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%94%BE%E7%89%A9%E7%B7%9A",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000049",
+    "genre": "数学・数字",
+    "title": "楕円には二つの焦点がある",
+    "teaser": "楕円には二つの焦点がある。その仕組みは？",
+    "detail": "楕円上の点から二つの焦点までの距離の和は一定。糸の両端を固定して張ったまま鉛筆を動かすと描ける。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A5%95%E5%86%86",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000050",
+    "genre": "数学・数字",
+    "title": "惑星の軌道は楕円で近似できる",
+    "teaser": "惑星の軌道は楕円で近似できる。その仕組みは？",
+    "detail": "二体問題では束縛された惑星の軌道は楕円で、太陽は焦点の一つに位置する。他天体の重力で実際の軌道は変化する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B1%E3%83%97%E3%83%A9%E3%83%BC%E3%81%AE%E6%B3%95%E5%89%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000051",
+    "genre": "数学・数字",
+    "title": "サイコロの目の期待値は3.5",
+    "teaser": "サイコロの目の期待値は3.5。その仕組みは？",
+    "detail": "公平な六面サイコロの目を平均すると(1+2+3+4+5+6)/6=3.5。実際に3.5の目が出るわけではない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%9F%E5%BE%85%E5%80%A4",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000052",
+    "genre": "数学・数字",
+    "title": "コインの連続した表は次の確率を変えない",
+    "teaser": "コインの連続した表は次の確率を変えない。その仕組みは？",
+    "detail": "公平で独立なコイン投げなら表が5回続いても次に表が出る確率は1/2。過去の結果だけでは次の結果は変わらない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%8B%AC%E7%AB%8B_%28%E7%A2%BA%E7%8E%87%E8%AB%96%29",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000053",
+    "genre": "数学・数字",
+    "title": "誕生日が一致する確率は意外に高い",
+    "teaser": "誕生日が一致する確率は意外に高い。その仕組みは？",
+    "detail": "365日が均等で独立と仮定すると23人の中に同じ誕生日の二人がいる確率は約50.7%。比較する組が253組もあるためだ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E8%AA%95%E7%94%9F%E6%97%A5%E3%81%AE%E3%83%91%E3%83%A9%E3%83%89%E3%83%83%E3%82%AF%E3%82%B9",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000054",
+    "genre": "数学・数字",
+    "title": "モンティホール問題では変更が有利",
+    "teaser": "モンティホール問題では変更が有利。その仕組みは？",
+    "detail": "司会者が必ず外れを開けて変更を提案する条件では、最初の選択を変えると当たる確率は1/3から2/3になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BB%E3%83%9B%E3%83%BC%E3%83%AB%E5%95%8F%E9%A1%8C",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000055",
+    "genre": "数学・数字",
+    "title": "二つのサイコロでは7が最も出やすい",
+    "teaser": "二つのサイコロでは7が最も出やすい。その仕組みは？",
+    "detail": "公平な六面サイコロ二個の和が7になる組合せは6通り、2になる組合せは1通り。36通りの結果が等確率なら7は1/6で出る。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A2%BA%E7%8E%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000056",
+    "genre": "数学・数字",
+    "title": "大数の法則は平均の安定を説明する",
+    "teaser": "大数の法則は平均の安定を説明する。その仕組みは？",
+    "detail": "独立で同じ分布の試行を重ねると、有限の期待値を持つ場合に標本平均は期待値へ近づく。短期の偏りが必ず解消するという意味ではない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%95%B0%E3%81%AE%E6%B3%95%E5%89%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000057",
+    "genre": "数学・数字",
+    "title": "平均値は極端な値に影響される",
+    "teaser": "平均値は極端な値に影響される。その仕組みは？",
+    "detail": "1、2、3、4、100の平均は22だが中央値は3。所得など偏りの大きなデータでは両方を見ると実態を理解しやすい。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AE%97%E8%A1%93%E5%B9%B3%E5%9D%87",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000058",
+    "genre": "数学・数字",
+    "title": "中央値は順番の中央の値",
+    "teaser": "中央値は順番の中央の値。その仕組みは？",
+    "detail": "データを小さい順に並べた中央の値を中央値という。偶数個の場合は通常中央二つの平均を取る。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%80%A4",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000059",
+    "genre": "数学・数字",
+    "title": "最頻値は最も多く現れる値",
+    "teaser": "最頻値は最も多く現れる値。その仕組みは？",
+    "detail": "2、2、3、4、5では2が最頻値。数値だけでなく好きな色などの分類データにも使える。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%80%E9%A0%BB%E5%80%A4",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000060",
+    "genre": "数学・数字",
+    "title": "標準偏差は散らばりの指標",
+    "teaser": "標準偏差は散らばりの指標。その仕組みは？",
+    "detail": "同じ平均でも値が広く散らばる集団と集中する集団がある。標準偏差は分散の平方根で、元データと同じ単位になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A8%99%E6%BA%96%E5%81%8F%E5%B7%AE",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000061",
+    "genre": "数学・数字",
+    "title": "正規分布は釣鐘形になる",
+    "teaser": "正規分布は釣鐘形になる。その仕組みは？",
+    "detail": "平均を中心に左右対称の連続分布で、平均から標準偏差一つ以内に約68%が入る。すべての自然現象が正規分布になるわけではない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AD%A3%E8%A6%8F%E5%88%86%E5%B8%83",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000062",
+    "genre": "数学・数字",
+    "title": "相関は因果関係を保証しない",
+    "teaser": "相関は因果関係を保証しない。その仕組みは？",
+    "detail": "アイスの売上と冷房使用量が同時に増えても、一方が他方を直接増やすとは限らない。気温という共通要因があり得る。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E9%96%A2%E9%96%A2%E4%BF%82",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000063",
+    "genre": "数学・数字",
+    "title": "シンプソンのパラドックスでは傾向が逆転する",
+    "teaser": "シンプソンのパラドックスでは傾向が逆転する。その仕組みは？",
+    "detail": "各集団でAの成功率が高くても、集団の人数構成が異なると全体ではBが高くなることがある。集計の内訳が重要だ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%B3%E3%83%97%E3%82%BD%E3%83%B3%E3%81%AE%E3%83%91%E3%83%A9%E3%83%89%E3%83%83%E3%82%AF%E3%82%B9",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000064",
+    "genre": "数学・数字",
+    "title": "順列と組合せは順序の扱いが違う",
+    "teaser": "順列と組合せは順序の扱いが違う。その仕組みは？",
+    "detail": "A、B、Cから二つ選ぶと組合せはAB、AC、BCの3通り。順番を区別する順列ではBAなども数えて6通りになる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B5%84%E5%90%88%E3%81%9B",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000065",
+    "genre": "数学・数字",
+    "title": "パスカルの三角形は組合せを表す",
+    "teaser": "パスカルの三角形は組合せを表す。その仕組みは？",
+    "detail": "両端を1とし内側を上の二数の和で作る三角形。各行には二項展開の係数が並ぶ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%B9%E3%82%AB%E3%83%AB%E3%81%AE%E4%B8%89%E8%A7%92%E5%BD%A2",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000066",
+    "genre": "数学・数字",
+    "title": "鳩の巣原理は重複を保証する",
+    "teaser": "鳩の巣原理は重複を保証する。その仕組みは？",
+    "detail": "箱が12個で物が13個なら少なくとも一箱に二個以上入る。13人なら同じ誕生月の人が必ずいることも示せる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B3%A9%E3%81%AE%E5%B7%A3%E5%8E%9F%E7%90%86",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000067",
+    "genre": "数学・数字",
+    "title": "集合の共通部分は重なりで表せる",
+    "teaser": "集合の共通部分は重なりで表せる。その仕組みは？",
+    "detail": "二つの集合を円で描き、重なりを両方に属する要素として表す。和集合はどちらかに属する要素全体になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%83%B3%E5%9B%B3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000068",
+    "genre": "数学・数字",
+    "title": "無限集合には部分と全体が同じ大きさの例がある",
+    "teaser": "無限集合には部分と全体が同じ大きさの例がある。その仕組みは？",
+    "detail": "自然数nと偶数2nを一対一に対応させられる。偶数は自然数の一部だが集合の濃度は等しい。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8F%AF%E7%AE%97%E9%9B%86%E5%90%88",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000069",
+    "genre": "数学・数字",
+    "title": "実数の無限は自然数の無限より大きい",
+    "teaser": "実数の無限は自然数の無限より大きい。その仕組みは？",
+    "detail": "0と1の間の実数を一覧にできると仮定し、各行の対応する桁と違う桁を選ぶと一覧にない数を作れる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%B3%E3%83%88%E3%83%BC%E3%83%AB%E3%81%AE%E5%AF%BE%E8%A7%92%E7%B7%9A%E8%AB%96%E6%B3%95",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000070",
+    "genre": "数学・数字",
+    "title": "ヒルベルトのホテルは満室でも客を入れられる",
+    "teaser": "ヒルベルトのホテルは満室でも客を入れられる。その仕組みは？",
+    "detail": "部屋が自然数で番号付けされ全室満室でも、客をn号室からn+1号室へ移せば1号室が空く。無限集合の思考実験だ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%AB%E3%83%99%E3%83%AB%E3%83%88%E3%81%AE%E7%84%A1%E9%99%90%E3%83%9B%E3%83%86%E3%83%AB",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000071",
+    "genre": "数学・数字",
+    "title": "二進法は0と1で数を表す",
+    "teaser": "二進法は0と1で数を表す。その仕組みは？",
+    "detail": "二進数1011は8+2+1で十進数11。電子回路では二つの状態を区別しやすいため広く使われる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E9%80%B2%E6%B3%95",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000072",
+    "genre": "数学・数字",
+    "title": "十六進法は二進数を短く表せる",
+    "teaser": "十六進法は二進数を短く表せる。その仕組みは？",
+    "detail": "二進数4桁は十六進数1桁に対応する。1111はF、1010はAとなり、コンピュータの値の表記に便利だ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E5%85%AD%E9%80%B2%E6%B3%95",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000073",
+    "genre": "数学・数字",
+    "title": "時計の計算は余りの数学",
+    "teaser": "時計の計算は余りの数学。その仕組みは？",
+    "detail": "10時の5時間後は3時。12で割った余りを考える合同式は曜日や暗号などにも使われる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%90%88%E5%90%8C%E5%BC%8F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000074",
+    "genre": "数学・数字",
+    "title": "うるう年には例外がある",
+    "teaser": "うるう年には例外がある。その仕組みは？",
+    "detail": "グレゴリオ暦では4で割り切れる年を原則うるう年とし、100で割り切れる年は除く。ただし400で割り切れる年はうるう年になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%96%8F%E5%B9%B4",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000075",
+    "genre": "数学・数字",
+    "title": "素数は公開鍵暗号に利用される",
+    "teaser": "素数は公開鍵暗号に利用される。その仕組みは？",
+    "detail": "RSAでは大きな素数の積を使う。積を求めるのは容易だが適切に選んだ大きな整数の素因数分解は難しいという性質を利用する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/RSA%E6%9A%97%E5%8F%B7",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000076",
+    "genre": "数学・数字",
+    "title": "チェック数字は入力誤りを検出する",
+    "teaser": "チェック数字は入力誤りを検出する。その仕組みは？",
+    "detail": "ISBNなどでは各桁から計算した値を末尾に加える。入力後に再計算して一致しなければ誤りの可能性が分かる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%87%E3%82%A3%E3%82%B8%E3%83%83%E3%83%88",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000077",
+    "genre": "数学・数字",
+    "title": "バーコードは数字を線のパターンで表す",
+    "teaser": "バーコードは数字を線のパターンで表す。その仕組みは？",
+    "detail": "一次元バーコードは線と空白の幅などで情報を符号化する。読み取り機は反射光の変化から情報を復元する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000078",
+    "genre": "数学・数字",
+    "title": "QRコードは一部の破損を訂正できる",
+    "teaser": "QRコードは一部の破損を訂正できる。その仕組みは？",
+    "detail": "誤り訂正符号を含むため、一定範囲の汚れや欠損があっても復元できる。訂正可能な量は設定や破損位置などによる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/QR%E3%82%B3%E3%83%BC%E3%83%89",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000079",
+    "genre": "数学・数字",
+    "title": "グラフ理論は点と線の関係を扱う",
+    "teaser": "グラフ理論は点と線の関係を扱う。その仕組みは？",
+    "detail": "都市を点、道路を線として表せば経路の問題を抽象化できる。実際の地図の形より接続関係が重要になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%95%E7%90%86%E8%AB%96",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000080",
+    "genre": "数学・数字",
+    "title": "一筆書きには奇数次数の条件がある",
+    "teaser": "一筆書きには奇数次数の条件がある。その仕組みは？",
+    "detail": "辺を持つ部分が連結な無向グラフでは奇数本の辺が接続する頂点が0個か2個なら全辺を一度ずつ通る道が存在する。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%A4%E3%83%A9%E3%83%BC%E8%B7%AF",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000081",
+    "genre": "数学・数字",
+    "title": "最短経路は距離の合計で決まる",
+    "teaser": "最短経路は距離の合計で決まる。その仕組みは？",
+    "detail": "直線距離が短くても道路の接続や通行条件で最短経路は変わる。非負の辺の重みならダイクストラ法で求められる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%80%E7%9F%AD%E7%B5%8C%E8%B7%AF%E5%95%8F%E9%A1%8C",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000082",
+    "genre": "数学・数字",
+    "title": "四色で平面地図を塗り分けられる",
+    "teaser": "四色で平面地図を塗り分けられる。その仕組みは？",
+    "detail": "境界線を共有する領域が同じ色にならないようにするには四つの色で十分。点だけで接する領域は隣接とみなさない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E8%89%B2%E5%AE%9A%E7%90%86",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000083",
+    "genre": "数学・数字",
+    "title": "ハノイの塔は枚数で手数が倍増する",
+    "teaser": "ハノイの塔は枚数で手数が倍増する。その仕組みは？",
+    "detail": "三本の棒で大きな円盤を小さな円盤の上に置かず移動する。n枚を移す最小手数は2ⁿ-1である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%8E%E3%82%A4%E3%81%AE%E5%A1%94",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000084",
+    "genre": "数学・数字",
+    "title": "魔方陣は行列の和が等しい",
+    "teaser": "魔方陣は行列の和が等しい。その仕組みは？",
+    "detail": "1から9を使う3×3の通常の魔方陣では各行、各列、二本の対角線の和が15になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E9%AD%94%E6%96%B9%E9%99%A3",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000085",
+    "genre": "数学・数字",
+    "title": "数独は足し算を必要としない",
+    "teaser": "数独は足し算を必要としない。その仕組みは？",
+    "detail": "各行、各列、3×3の区画に1～9を一度ずつ配置するパズル。数字は記号として働き、計算能力より論理的な絞り込みが重要だ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%95%B0%E7%8B%AC",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000086",
+    "genre": "数学・数字",
+    "title": "チェス盤の米粒は指数的に増える",
+    "teaser": "チェス盤の米粒は指数的に増える。その仕組みは？",
+    "detail": "最初のマスに1粒、次に2粒と倍増させると64マスの合計は2⁶⁴-1粒。小さな倍増が巨大な量になる例だ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8C%87%E6%95%B0%E9%96%A2%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000087",
+    "genre": "数学・数字",
+    "title": "紙を折ると理論上の厚さは倍増する",
+    "teaser": "紙を折ると理論上の厚さは倍増する。その仕組みは？",
+    "detail": "厚さ0.1mmの紙を理想的に42回二つ折りすると約44万kmになる。実際には紙の大きさや強度の制約で実行できない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8C%87%E6%95%B0%E9%96%A2%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000088",
+    "genre": "数学・数字",
+    "title": "一億秒は約3.17年",
+    "teaser": "一億秒は約3.17年。その仕組みは？",
+    "detail": "一年を365.25日とすると約3156万秒。一億秒をこの値で割ると約3.17年になる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A7%92",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000089",
+    "genre": "数学・数字",
+    "title": "光年は時間ではなく距離",
+    "teaser": "光年は時間ではなく距離。その仕組みは？",
+    "detail": "光が真空中を一年間に進む距離で約9.46兆km。名称に年が入るが距離の単位である。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E5%B9%B4",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000090",
+    "genre": "数学・数字",
+    "title": "科学記数法は巨大な数を短く書ける",
+    "teaser": "科学記数法は巨大な数を短く書ける。その仕組みは？",
+    "detail": "300000000は3×10⁸と書ける。小さな数も負の指数で表せるので桁数の多い測定値に便利だ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A7%91%E5%AD%A6%E7%9A%84%E8%A8%98%E6%95%B0%E6%B3%95",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000091",
+    "genre": "数学・数字",
+    "title": "グーゴルは1の後に0が100個",
+    "teaser": "グーゴルは1の後に0が100個。その仕組みは？",
+    "detail": "10の100乗をグーゴルという。観測可能な宇宙の原子数の一般的な推定よりもはるかに大きい数だ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%BC%E3%82%B4%E3%83%AB",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000092",
+    "genre": "数学・数字",
+    "title": "無限大は普通の実数ではない",
+    "teaser": "無限大は普通の実数ではない。その仕組みは？",
+    "detail": "無限大は際限なく増えることなどを表す概念で、通常の実数として足し引きできる値ではない。∞-∞は一般に値が定まらない。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%84%A1%E9%99%90%E5%A4%A7",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000093",
+    "genre": "数学・数字",
+    "title": "微分は瞬間の変化率を求める",
+    "teaser": "微分は瞬間の変化率を求める。その仕組みは？",
+    "detail": "移動距離を時間で微分すると速度になる。グラフでは接線の傾きに対応し、曲線の変化を局所的に調べられる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BE%AE%E5%88%86",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000094",
+    "genre": "数学・数字",
+    "title": "積分は小さな量の合計を求める",
+    "teaser": "積分は小さな量の合計を求める。その仕組みは？",
+    "detail": "速度を時間について積分すると変位になる。グラフと横軸の間の符号付き面積として理解できる場合もある。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A9%8D%E5%88%86",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000095",
+    "genre": "数学・数字",
+    "title": "微分と積分は逆の関係を持つ",
+    "teaser": "微分と積分は逆の関係を持つ。その仕組みは？",
+    "detail": "連続な関数を変数上限まで積分してから微分すると元の関数になる。変化率と累積量を結びつける定理だ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BE%AE%E7%A9%8D%E5%88%86%E5%AD%A6%E3%81%AE%E5%9F%BA%E6%9C%AC%E5%AE%9A%E7%90%86",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000096",
+    "genre": "数学・数字",
+    "title": "自然対数の底eは約2.718",
+    "teaser": "自然対数の底eは約2.718。その仕組みは？",
+    "detail": "年利100%をn回に分けて複利計算した(1+1/n)ⁿはnを大きくするとeに近づく。連続的な成長の計算に現れる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%82%A4%E3%83%94%E3%82%A2%E6%95%B0",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000097",
+    "genre": "数学・数字",
+    "title": "オイラーの等式は五つの定数を結ぶ",
+    "teaser": "オイラーの等式は五つの定数を結ぶ。その仕組みは？",
+    "detail": "e^(iπ)+1=0は指数関数と三角関数の関係から導かれる。e、i、π、1、0を一つの等式で結ぶ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%A4%E3%83%A9%E3%83%BC%E3%81%AE%E7%AD%89%E5%BC%8F",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000098",
+    "genre": "数学・数字",
+    "title": "行列は数を長方形に並べたもの",
+    "teaser": "行列は数を長方形に並べたもの。その仕組みは？",
+    "detail": "行と列に数を配置した行列は連立方程式や座標変換を表せる。画像処理や機械学習にも広く使われる。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E8%A1%8C%E5%88%97",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000099",
+    "genre": "数学・数字",
+    "title": "ベクトルは大きさと向きを持つ",
+    "teaser": "ベクトルは大きさと向きを持つ。その仕組みは？",
+    "detail": "平面上の矢印で表せるベクトルは移動や力の表現に便利。二つのベクトルの和は平行四辺形の対角線として描ける。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%99%E3%82%AF%E3%83%88%E3%83%AB",
+        "verification": "未確認"
+      }
+    ]
+  },
+  {
+    "id": "MATH-0000100",
+    "genre": "数学・数字",
+    "title": "座標の回転は距離を保つ",
+    "teaser": "座標の回転は距離を保つ。その仕組みは？",
+    "detail": "平面上の点を原点の周りに回転しても原点からの距離や点同士の距離は変わらない。形を保つ変換の一つだ。",
+    "sources": [
+      {
+        "name": "Wikipedia（出典候補）",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9B%9E%E8%BB%A2_%28%E6%95%B0%E5%AD%A6%29",
+        "verification": "未確認"
+      }
+    ]
+  }
+]

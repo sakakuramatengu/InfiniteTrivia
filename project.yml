@@ -6,12 +6,14 @@ targets:
   InfiniteTrivia:
     type: application
     platform: iOS
-    sources: [Sources]
+    sources:
+      - path: Sources
+        excludes: [TriviaData, MangaAssets, TriviaScenes.json, TitleBackground.png]
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.local.infinitetrivia
-        MARKETING_VERSION: '0.6'
-        CURRENT_PROJECT_VERSION: '12'
+        MARKETING_VERSION: '0.7.3'
+        CURRENT_PROJECT_VERSION: '16'
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: InfiniteTrivia
         INFOPLIST_KEY_CFBundleName: InfiniteTrivia

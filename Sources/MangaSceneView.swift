@@ -6,7 +6,7 @@ struct MangaScene: Decodable {
     struct Label: Decodable { let text: String; let x,y,size: Double }
     struct Line: Decodable { let x1,y1,x2,y2: Double; let arrow: Bool }
     struct Dot: Decodable { let x,y,r: Double }
-    struct Diagram: Decodable { let kind: String; let x,y,w,h: Double; let angle: Double? }
+    struct Diagram: Decodable { let kind: String; let x,y,w,h: Double; let angle: Double?; let item: Int? }
     let diagrams: [Diagram]?
     let assets: [Asset]
     let labels: [Label]
@@ -75,7 +75,7 @@ struct MangaSceneView: View {
                 let origin = point(d.x,d.y)
                 c.translateBy(x: origin.x, y: origin.y)
                 c.scaleBy(x: CGFloat(d.w)*s/100, y: CGFloat(d.h)*s/100)
-                DiagramRenderer.draw(d.kind, angle: d.angle ?? 0, in: c)
+                DiagramRenderer.draw(d.kind, angle: d.angle ?? 0, item: d.item ?? 0, in: c)
             }
             for label in scene.labels {
                 context.draw(Text(label.text).font(.system(size:CGFloat(label.size)*s,weight:.bold)).foregroundColor(.white), at:point(label.x,label.y))
@@ -93,7 +93,7 @@ struct MangaSceneView: View {
 }
 
 private enum DiagramRenderer {
-    static func draw(_ kind: String, angle: Double, in c: GraphicsContext) {
+    static func draw(_ kind: String, angle: Double, item: Int, in c: GraphicsContext) {
         let ink = Color.white.opacity(0.85)
         func stroke(_ p: Path, dashed: Bool = false) {
             c.stroke(p, with: .color(ink), style: StrokeStyle(lineWidth: 1.2, lineCap: .round, dash: dashed ? [3, 3] : []))
@@ -158,7 +158,7 @@ private enum DiagramRenderer {
                 let p = Path(ellipseIn:CGRect(x:x-r,y:y-r,width:r*2,height:r*2))
                 c.fill(p,with:.color(.white.opacity(0.22))); stroke(p)
             }
-        default: break
+        default: MathDiagramRenderer.draw(kind, item: item, in: c)
         }
     }
 }
